@@ -3,4 +3,31 @@ body {
   color: #FFFFFF;
   font-family: "Roboto Mono", monospace;
   line-height: 1.6;
+}
+
+.header {
+  width: 100%;
+  padding: 20px 20px;
+}
+.header__inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.header__logo {
+  color: #FFFFFF;
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.header .menu-btn {
+  background: none;
+  border: none;
+  color: #FFFFFF;
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
 }/*# sourceMappingURL=app.css.map */
