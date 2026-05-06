@@ -36,22 +36,24 @@ html, body {
 .hero__title span {
   display: block;
   font-family: "Montserrat", sans-serif;
-  font-size: 14px;
+  font-size: 13px;
   letter-spacing: 0;
   margin-top: 10px;
   color: #FF2A2A;
+  font-weight: 200;
 }
 .hero__description {
   margin-top: 15px;
 }
 .hero__description p {
   font-family: "Montserrat", sans-serif;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.5;
   color: #FFFFFF;
   margin-bottom: 25px;
   max-width: 260px;
   text-transform: uppercase;
+  font-weight: 200;
 }
 .hero__description a {
   display: inline-block;
@@ -96,4 +98,104 @@ html, body {
   font-weight: 700;
   text-transform: uppercase;
   cursor: pointer;
+}
+
+.container {
+  width: 100%;
+  padding-left: 20px;
+  padding-right: 20px;
+  box-sizing: border-box;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.info-section {
+  padding: 60px 0;
+  background-color: #161616;
+  border-bottom: 1px solid #6C6C6C;
+}
+.info-section__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.info-section__left-column .section-label {
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+  color: #FF2A2A;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+.info-section__right-column .main-text {
+  font-family: "Roboto Mono", monospace;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.3;
+  color: #FFFFFF;
+  margin-bottom: 40px;
+  font-weight: 200;
+}
+.info-section__right-column .red-line-block {
+  border-left: 3px solid #FF2A2A;
+  padding-left: 15px;
+}
+.info-section__right-column .red-line-block p {
+  font-family: "Roboto Mono", monospace;
+  font-size: 19px;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  line-height: 1.2;
+  font-weight: 400;
+}
+.info-section__right-column .red-line-block p:last-child {
+  margin-bottom: 0;
+}
+
+.info-block {
+  padding: 60px 0;
+  background-color: #161616;
+  border-bottom: 1px solid #6C6C6C;
+}
+.info-block__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.info-block__inner .section-status {
+  font-family: "Roboto Mono", monospace;
+  font-size: 13px;
+  color: #FF2A2A;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.info-block__inner .timer {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 15px;
+  justify-content: center;
+}
+.info-block__inner .timer__box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.info-block__inner .timer__number {
+  color: #FFFFFF;
+  font-size: 40px;
+  font-family: "Roboto Mono", monospace;
+  font-weight: 200;
+}
+.info-block__inner .timer__text {
+  color: #FF2A2A;
+  font-size: 16px;
+  font-family: "Montserrat", sans-serif;
+  padding-top: 10px;
+}
+.info-block__inner .timer__sep {
+  color: #FF2A2A;
+  font-size: 30px;
+  font-family: "Montserrat", sans-serif;
+  padding-top: 5px;
 }/*# sourceMappingURL=app.css.map */
