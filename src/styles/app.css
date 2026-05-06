@@ -155,7 +155,6 @@ html, body {
 .info-block {
   padding: 60px 0;
   background-color: #161616;
-  border-bottom: 1px solid #6C6C6C;
 }
 .info-block__inner {
   display: flex;
@@ -198,4 +197,61 @@ html, body {
   font-size: 30px;
   font-family: "Montserrat", sans-serif;
   padding-top: 5px;
+}
+
+.info-block {
+  padding: 60px 0;
+  background-color: #161616;
+}
+.info-block__left {
+  color: #FF2A2A;
+  font-size: 13px;
+  font-family: "Roboto Mono", monospace;
+  padding-top: 10px;
+  font-weight: 200;
+  text-transform: uppercase;
+}
+.info-block__wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.info-block__content {
+  width: 100%;
+}
+
+.citizen-menu__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.citizen-menu__item {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.citizen-menu__item:first-child {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+.citizen-menu__link {
+  display: flex;
+  align-items: center;
+  padding: 20px 0;
+  gap: 20px;
+  text-decoration: none;
+  transition: opacity 0.3s;
+}
+.citizen-menu__link:hover {
+  opacity: 0.7;
+}
+.citizen-menu__number {
+  color: #FF2A2A;
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  min-width: 50px;
+}
+.citizen-menu__text {
+  color: #FFFFFF;
+  font-family: "Roboto Mono", monospace;
+  font-size: 18px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
 }/*# sourceMappingURL=app.css.map */
