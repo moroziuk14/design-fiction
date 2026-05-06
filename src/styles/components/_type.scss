@@ -1,9 +1,11 @@
-body {
-    background-color: $bg-color;
-    color: $white;
-    font-family: $font-main;
-    line-height: 1.6;
+html, body {
+    max-width: 100%;
+    overflow-x: hidden; 
+    margin: 0;
+    padding: 0;
 }
 
-
+* {
+    box-sizing: border-box;
+}
 

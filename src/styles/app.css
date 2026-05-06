@@ -1,13 +1,79 @@
-body {
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  padding: 80px 20px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
   background-color: #161616;
+  overflow: hidden;
+  border-bottom: 1px solid #6C6C6C;
+}
+.hero__image, .hero__intro, .hero__invisible {
+  display: none;
+}
+.hero__title {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 83px;
+  line-height: 1.2;
+  letter-spacing: 0.07em;
   color: #FFFFFF;
-  font-family: "Roboto Mono", monospace;
-  line-height: 1.6;
+  margin: 20px 0;
+}
+.hero__title span {
+  display: block;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  letter-spacing: 0;
+  margin-top: 10px;
+  color: #FF2A2A;
+}
+.hero__description {
+  margin-top: 15px;
+}
+.hero__description p {
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #FFFFFF;
+  margin-bottom: 25px;
+  max-width: 260px;
+  text-transform: uppercase;
+}
+.hero__description a {
+  display: inline-block;
+  padding: 12px 20px;
+  border: 1px solid #FF2A2A;
+  color: #FF2A2A;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+.hero__description a:hover {
+  background-color: #FF2A2A;
+  color: #FFFFFF;
 }
 
 .header {
   width: 100%;
   padding: 20px 20px;
+  background-color: #161616;
+  border-bottom: 1px solid #6C6C6C;
 }
 .header__inner {
   display: flex;

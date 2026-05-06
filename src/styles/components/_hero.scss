@@ -1,0 +1,69 @@
+.hero {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    padding: 80px 20px 40px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; 
+    background-color: $bg-color; 
+    overflow: hidden;
+    border-bottom: 1px solid $gray;
+
+    &__image, &__intro, &__invisible {
+        display: none; 
+    }
+
+    &__title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500; 
+    font-size: 83px; 
+    line-height: 1.2; 
+    letter-spacing: 0.07em; 
+    color: $white;
+    margin: 20px 0;
+
+    span {
+        display: block; 
+        font-family: $font-mono; 
+        font-size: 14px; 
+        letter-spacing: 0; 
+        margin-top: 10px;
+        color: $red;
+    }
+  }
+
+  &__description {
+        margin-top: 15px; 
+        
+        p {
+            font-family: $font-mono;
+            font-size: 14px;
+            line-height: 1.5;
+            color: $white;
+            margin-bottom: 25px;
+            max-width: 260px;
+            text-transform: uppercase;
+        }
+
+        a {
+            display: inline-block;
+            padding: 12px 20px;
+            border: 1px solid $red;
+            color: $red;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-family: $font-mono;
+            font-size: 14px;
+            transition: all 0.3s ease;
+
+            &:hover {
+                background-color: $red;
+                color: $white;
+            }
+        }
+    } 
+}
+
+
+ 
