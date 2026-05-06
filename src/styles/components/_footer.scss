@@ -1,0 +1,99 @@
+.footer {
+    background-color: $bg-color;
+    border-top: 1px solid rgba($gray, 0.1); 
+    padding: 60px 0 30px;
+
+    &__inner {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    &__info {
+        .footer__logo {
+            display: block;
+            font-size: 40px;
+            font-weight: 200;
+            color: $red;
+            font-family: $font-main;
+            margin-bottom: 20px;
+        }
+        
+        .footer__address, .footer__phone {
+            font-size: 16px;
+            font-weight: 200;
+            color: $white;
+            font-family: $font-main;
+            font-style: normal;
+            line-height: 1.4;
+            margin-bottom: 15px;
+        }
+    }
+
+    &__block {
+        .footer__title {
+           color: $red;
+           display: block;
+           margin-bottom: 15px;
+           font-size: 16px;
+           text-transform: uppercase;
+        }
+    }
+
+    &__list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        
+        li {
+            margin-bottom: 12px;
+            color: $white;
+            font-size: 16px;
+            
+            a {
+                color: $white;
+                text-decoration: none; 
+                transition: 0.3s;
+
+                    &:hover {              
+                    opacity: 0.7;
+                    color: $red;
+                }
+
+            }
+
+        }
+    }
+
+    &__bar {
+        border-top: 1px solid rgba($gray, 0.1); 
+        margin-top:40px;
+        padding-top:20px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    &__copyright {
+        color: $gray;
+        font-size: 13px;
+        font-family: $font-main;
+    }
+
+    &__status {
+        font-size: 16px;
+        font-family: $font-main;
+        display: flex;       
+        align-items: center;
+        color: $gray;
+        
+        .footer__dot {
+            display: inline-block;
+            background-color: $red;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;        
+            margin-right: 10px;
+        }
+    }
+}
