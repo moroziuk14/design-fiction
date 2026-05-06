@@ -254,4 +254,38 @@ html, body {
   font-size: 18px;
   text-transform: uppercase;
   letter-spacing: 1px;
+}
+
+.active-zones {
+  padding-bottom: 60px;
+  padding-top: 60px;
+  background-color: #161616;
+}
+.active-zones__header {
+  display: flex;
+  flex-direction: column;
+}
+.active-zones__title {
+  font-family: "Roboto Mono", monospace;
+  font-size: 40px;
+  font-weight: 300;
+  line-height: normal;
+  color: #FFFFFF;
+}
+.active-zones__title .active-zones__subtitle {
+  color: #FF2A2A;
+  display: block;
+}
+.active-zones__meta {
+  font-size: 16px;
+  font-weight: 300;
+  color: #6C6C6C;
+  line-height: 22px;
+  font-family: "Roboto Mono", monospace;
+}
+.active-zones__map-container {
+  margin-top: 20px;
+}
+.active-zones__map-image {
+  display: none;
 }/*# sourceMappingURL=app.css.map */
