@@ -412,4 +412,60 @@ html, body {
   height: 8px;
   border-radius: 50%;
   margin-right: 10px;
+}
+
+.accordion {
+  border-top: 1px solid #6C6C6C;
+  margin-top: 0px;
+  background-color: #161616;
+  padding: 0 20px;
+}
+.accordion__item {
+  border-top: 1px solid #6C6C6C;
+}
+.accordion__item:first-child {
+  border-top: none;
+}
+.accordion__item[open] .accordion__icon {
+  transform: rotate(45deg);
+  color: #FF2A2A;
+}
+.accordion__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+  cursor: pointer;
+  list-style: none;
+}
+.accordion__number {
+  color: #FF2A2A;
+  font-family: "Roboto Mono", monospace;
+  font-size: 28px;
+  font-weight: 300;
+  margin-right: 30px;
+}
+.accordion__title {
+  color: #FFFFFF;
+  font-family: "Roboto Mono", monospace;
+  font-size: 21px;
+  font-weight: 300;
+  flex-grow: 1;
+}
+.accordion__icon {
+  font-size: 24px;
+  color: #FFFFFF;
+  transition: 0.3s;
+}
+.accordion__content {
+  padding-bottom: 25px;
+  padding-left: 45px;
+}
+.accordion__content p {
+  background-color: #161616;
+  color: #FFFFFF;
+  font-family: "Roboto Mono", monospace;
+  font-size: 16px;
+  font-weight: 100;
+  line-height: 1.5;
 }/*# sourceMappingURL=app.css.map */

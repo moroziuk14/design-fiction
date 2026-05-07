@@ -1,0 +1,76 @@
+.accordion {
+    border-top: 1px solid $gray;
+    margin-top: 0px;
+    background-color: $bg-color;
+    padding: 0 20px;
+
+
+    &__item {
+       border-top: 1px solid $gray;
+
+       &:first-child {
+            border-top: none; 
+        }
+    
+
+    //quand le menu est ouvert - attribut [open]
+    &[open] {
+            .accordion__icon {
+                transform: rotate(45deg); 
+                color: $red;
+            }
+        }
+    }
+
+
+
+    &__header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 20px 0;
+        cursor: pointer;
+        list-style: none;
+        
+    }
+
+    &__number {
+        
+         color: $red;
+         font-family: $font-main;
+         font-size: 28px;
+         font-weight: 300;
+         margin-right: 30px;
+         
+    }
+
+    &__title {
+         color: $white;
+         font-family: $font-main;
+         font-size: 21px;
+         font-weight: 300;
+         flex-grow: 1;
+
+    }
+
+    &__icon {
+       font-size: 24px;
+       color: $white;
+       transition: 0.3s;
+    
+    }
+
+    &__content {
+        padding-bottom: 25px;  
+        padding-left: 45px;
+        
+        p {
+            background-color: $bg-color;
+            color: $white;
+            font-family: $font-main;
+            font-size: 16px;
+            font-weight: 100;
+            line-height: 1.5;
+        }
+    }
+}
