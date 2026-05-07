@@ -34,6 +34,17 @@
     }
   }
 
+  &__status--red {
+        display: block; 
+        font-family: $font-mono; 
+        font-size: 13px; 
+        letter-spacing: 0; 
+        color: $red;
+        font-weight: 200;
+        text-transform: uppercase;
+    }
+
+
   &__description {
         margin-top: 15px; 
         
@@ -68,4 +79,39 @@
 }
 
 
- 
+ .rules-hero {
+    padding: 80px 20px 40px; 
+    background-color: $bg-color;
+
+    &__status--red {
+        display: block; 
+        font-family: $font-mono; 
+        font-size: 13px; 
+        color: $red;
+        font-weight: 200;
+        text-transform: uppercase;
+        margin-bottom: 20px; 
+    }
+
+    &__title {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 500; 
+        font-size: 52px; 
+        line-height: 1.1; 
+        color: $white;
+        text-transform: uppercase;
+        margin-bottom: 25px;
+    }
+
+    &__subtitle {
+        font-family: $font-mono;
+        font-size: 16px;
+        color: $white;
+        text-transform: uppercase;
+        font-weight: 200;
+
+        & .rules-hero__accent--red {
+            color: $red;
+        }
+    }
+}

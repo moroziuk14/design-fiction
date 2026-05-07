@@ -42,6 +42,15 @@ html, body {
   color: #FF2A2A;
   font-weight: 200;
 }
+.hero__status--red {
+  display: block;
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0;
+  color: #FF2A2A;
+  font-weight: 200;
+  text-transform: uppercase;
+}
 .hero__description {
   margin-top: 15px;
 }
@@ -69,6 +78,39 @@ html, body {
 .hero__description a:hover {
   background-color: #FF2A2A;
   color: #FFFFFF;
+}
+
+.rules-hero {
+  padding: 80px 20px 40px;
+  background-color: #161616;
+}
+.rules-hero__status--red {
+  display: block;
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+  color: #FF2A2A;
+  font-weight: 200;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+.rules-hero__title {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 52px;
+  line-height: 1.1;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+}
+.rules-hero__subtitle {
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  color: #FFFFFF;
+  text-transform: uppercase;
+  font-weight: 200;
+}
+.rules-hero__subtitle .rules-hero__accent--red {
+  color: #FF2A2A;
 }
 
 .header {
