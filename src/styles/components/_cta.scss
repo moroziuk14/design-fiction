@@ -1,0 +1,42 @@
+.cta {
+    padding: 100px 0;
+    background-color: $bg-color; 
+    border-top: 1px solid rgba($gray, 0.1);
+
+    &__grid {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+
+       
+    }
+
+    &__title {
+        font-family: $font-mono;
+        font-weight: 700;
+        font-size: 40px; 
+        line-height: 0.9;
+        color: $white !important; 
+        text-transform: uppercase;
+        margin: 0;
+
+        .accent-red {
+            color: $red !important;
+        }
+    }
+
+    &__button {
+        display: inline-block;
+        font-family: $font-mono;
+        font-size: 18px;
+        color: $red;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        padding-bottom: 10px; 
+
+        &:hover {
+            opacity: 0.7;
+            transform: translateX(10px);
+        }
+    }
+}

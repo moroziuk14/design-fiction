@@ -138,6 +138,7 @@ html, body {
   box-sizing: border-box;
   max-width: 1200px;
   margin: 0 auto;
+  padding-left: 20px;
 }
 
 .info-section {
@@ -457,4 +458,40 @@ html, body {
   font-size: 16px;
   font-weight: 100;
   line-height: 1.5;
+}
+
+.cta {
+  padding: 100px 0;
+  background-color: #161616;
+  border-top: 1px solid rgba(108, 108, 108, 0.1);
+}
+.cta__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.cta__title {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 0.9;
+  color: #FFFFFF !important;
+  text-transform: uppercase;
+  margin: 0;
+}
+.cta__title .accent-red {
+  color: #FF2A2A !important;
+}
+.cta__button {
+  display: inline-block;
+  font-family: "Montserrat", sans-serif;
+  font-size: 18px;
+  color: #FF2A2A;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  padding-bottom: 10px;
+}
+.cta__button:hover {
+  opacity: 0.7;
+  transform: translateX(10px);
 }/*# sourceMappingURL=app.css.map */
