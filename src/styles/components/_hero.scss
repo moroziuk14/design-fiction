@@ -2,7 +2,7 @@
     position: relative;
     width: 100%;
     min-height: 100vh;
-    padding: 80px 20px 40px; 
+    padding: 80px 0px 40px; 
     display: flex;
     flex-direction: column;
     justify-content: flex-start; 
@@ -23,23 +23,14 @@
     color: $white;
     margin: 20px 0;
 
-    span {
-        display: block; 
-        font-family: $font-mono; 
-        font-size: 13px; 
-        letter-spacing: 0; 
-        margin-top: 10px;
-        color: $red;
-        font-weight: 200;
-    }
+
   }
 
-  &__status--red {
+  &__status {
         display: block; 
         font-family: $font-mono; 
         font-size: 13px; 
         letter-spacing: 0; 
-        color: $red;
         font-weight: 200;
         text-transform: uppercase;
     }
@@ -80,14 +71,13 @@
 
 
  .rules-hero {
-    padding: 80px 20px 40px; 
+    padding: 80px 0px 40px; 
     background-color: $bg-color;
 
-    &__status--red {
+    &__status {
         display: block; 
         font-family: $font-mono; 
         font-size: 13px; 
-        color: $red;
         font-weight: 200;
         text-transform: uppercase;
         margin-bottom: 20px; 
@@ -110,8 +100,6 @@
         text-transform: uppercase;
         font-weight: 200;
 
-        & .rules-hero__accent--red {
-            color: $red;
-        }
+        
     }
 }
