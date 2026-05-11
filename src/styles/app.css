@@ -295,6 +295,35 @@ html, body {
   letter-spacing: 1px;
 }
 
+.btn-action {
+  display: inline-block;
+  padding: 12px 20px;
+  background: transparent;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-family: "Montserrat", sans-serif;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 1px solid;
+}
+.btn-action--accept {
+  border-color: #00FF66;
+  color: #00FF66;
+}
+.btn-action--accept:hover {
+  background-color: #00FF66;
+  color: #000000;
+}
+.btn-action--refuse {
+  border-color: #FF2A2A;
+  color: #FF2A2A;
+}
+.btn-action--refuse:hover {
+  background-color: #FF2A2A;
+  color: #FFFFFF;
+}
+
 .active-zones {
   padding-bottom: 60px;
   padding-top: 60px;
