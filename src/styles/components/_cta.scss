@@ -39,4 +39,37 @@
             transform: translateX(10px);
         }
     }
+
+
+    &__stats {
+        display: flex;
+        gap: 80px;
+        margin-bottom: 60px;
+
+        &-item {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+
+            .cta__stats-number {
+                font-family: $font-mono;
+                font-size:  28px; 
+                font-weight: 600;
+                color: $white;
+
+                &--red {
+                    color: $red;
+                 }
+            }
+
+            .cta__stats-label {
+                font-family: $font-main;
+                font-size:  16px; 
+                font-weight: 400;
+                color: $gray;
+            }
+        }
+    }
 }
+
+

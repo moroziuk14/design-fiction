@@ -530,4 +530,29 @@ html, body {
 .cta__button:hover {
   opacity: 0.7;
   transform: translateX(10px);
+}
+.cta__stats {
+  display: flex;
+  gap: 80px;
+  margin-bottom: 60px;
+}
+.cta__stats-item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.cta__stats-item .cta__stats-number {
+  font-family: "Montserrat", sans-serif;
+  font-size: 28px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+.cta__stats-item .cta__stats-number--red {
+  color: #FF2A2A;
+}
+.cta__stats-item .cta__stats-label {
+  font-family: "Roboto Mono", monospace;
+  font-size: 16px;
+  font-weight: 400;
+  color: #6C6C6C;
 }/*# sourceMappingURL=app.css.map */
