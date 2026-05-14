@@ -17,10 +17,14 @@ html, body {
   color: #00FF66 !important;
 }
 
+.accent-grey {
+  color: #6C6C6C !important;
+}
+
 .hero {
   position: relative;
   width: 100%;
-  min-height: 100vh;
+  min-height: 80vh;
   padding: 80px 0px 40px;
   display: flex;
   flex-direction: column;
@@ -40,26 +44,30 @@ html, body {
   letter-spacing: 0.07em;
   color: #FFFFFF;
   margin: 20px 0;
+  margin-bottom: 55px;
 }
 .hero__status {
+  padding-top: -20px;
   display: block;
-  font-family: "Montserrat", sans-serif;
+  font-family: "Roboto Mono", monospace;
   font-size: 13px;
   letter-spacing: 0;
   font-weight: 200;
   text-transform: uppercase;
 }
+.hero__accent-grey {
+  margin-top: 45px;
+}
 .hero__description {
   margin-top: 15px;
 }
 .hero__description p {
-  font-family: "Montserrat", sans-serif;
+  font-family: "Roboto Mono", monospace;
   font-size: 16px;
   line-height: 1.5;
   color: #FFFFFF;
   margin-bottom: 25px;
-  max-width: 260px;
-  text-transform: uppercase;
+  max-width: 350px;
   font-weight: 200;
 }
 .hero__description a {
@@ -355,7 +363,10 @@ html, body {
   margin-top: 20px;
 }
 .active-zones__map-image {
-  display: none;
+  width: 100%;
+  max-width: 1000px;
+  height: auto;
+  margin-top: 35px;
 }
 
 .footer {

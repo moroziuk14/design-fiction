@@ -35,6 +35,9 @@
     }
 
     &__map-image {
-        display: none;
+        width: 100%; 
+        max-width: 1000px; 
+        height: auto;
+        margin-top: 35px;
     }
 }

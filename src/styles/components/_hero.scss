@@ -1,7 +1,7 @@
 .hero {
     position: relative;
     width: 100%;
-    min-height: 100vh;
+    min-height: 80vh;
     padding: 80px 0px 40px; 
     display: flex;
     flex-direction: column;
@@ -22,17 +22,23 @@
     letter-spacing: 0.07em; 
     color: $white;
     margin: 20px 0;
+    margin-bottom: 55px;
 
 
   }
 
   &__status {
+        padding-top: -20px;
         display: block; 
-        font-family: $font-mono; 
+        font-family: $font-main; 
         font-size: 13px; 
         letter-spacing: 0; 
         font-weight: 200;
         text-transform: uppercase;
+    }
+
+    &__accent-grey {
+       margin-top: 45px;
     }
 
 
@@ -40,13 +46,12 @@
         margin-top: 15px; 
         
         p {
-            font-family: $font-mono;
+            font-family: $font-main;
             font-size: 16px;
             line-height: 1.5;
             color: $white;
             margin-bottom: 25px;
-            max-width: 260px;
-            text-transform: uppercase;
+            max-width: 350px;
             font-weight: 200;
         }
 
