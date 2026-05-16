@@ -21,6 +21,24 @@ html, body {
   color: #6C6C6C !important;
 }
 
+body {
+  font-family: "Roboto Mono", monospace;
+  background-color: #161616;
+  color: #FFFFFF;
+  max-width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Montserrat", sans-serif;
+}
+
+p {
+  font-family: "Roboto Mono", monospace;
+}
+
 .hero {
   position: relative;
   width: 100%;
@@ -29,7 +47,6 @@ html, body {
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
-  background-color: #161616;
   overflow: hidden;
   border-bottom: 1px solid #6C6C6C;
 }
@@ -37,7 +54,6 @@ html, body {
   display: none;
 }
 .hero__title {
-  font-family: "Montserrat", sans-serif;
   font-weight: 500;
   font-size: 83px;
   line-height: 1.2;
@@ -47,12 +63,11 @@ html, body {
   margin-bottom: 55px;
 }
 .hero__status {
-  padding-top: -20px;
+  margin-top: -20px;
   display: block;
-  font-family: "Roboto Mono", monospace;
   font-size: 13px;
   letter-spacing: 0;
-  font-weight: 200;
+  font-weight: 300;
   text-transform: uppercase;
 }
 .hero__accent-grey {
@@ -62,7 +77,6 @@ html, body {
   margin-top: 15px;
 }
 .hero__description p {
-  font-family: "Roboto Mono", monospace;
   font-size: 16px;
   line-height: 1.5;
   color: #FFFFFF;
@@ -77,7 +91,6 @@ html, body {
   color: #FF2A2A;
   text-decoration: none;
   text-transform: uppercase;
-  font-family: "Montserrat", sans-serif;
   font-size: 14px;
   transition: all 0.3s ease;
 }
@@ -88,18 +101,24 @@ html, body {
 
 .rules-hero {
   padding: 80px 0px 40px;
-  background-color: #161616;
+  position: relative;
+  width: 100%;
+  min-height: 60vh;
+  padding: 80px 0px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  overflow: hidden;
+  border-bottom: 1px solid #6C6C6C;
 }
 .rules-hero__status {
   display: block;
-  font-family: "Montserrat", sans-serif;
   font-size: 13px;
   font-weight: 200;
   text-transform: uppercase;
   margin-bottom: 20px;
 }
 .rules-hero__title {
-  font-family: "Montserrat", sans-serif;
   font-weight: 500;
   font-size: 52px;
   line-height: 1.1;
@@ -108,7 +127,6 @@ html, body {
   margin-bottom: 25px;
 }
 .rules-hero__subtitle {
-  font-family: "Montserrat", sans-serif;
   font-size: 16px;
   color: #FFFFFF;
   text-transform: uppercase;
@@ -121,7 +139,6 @@ html, body {
 .header {
   width: 100%;
   padding: 20px 20px;
-  background-color: #161616;
   border-bottom: 1px solid #6C6C6C;
 }
 .header__inner {
@@ -131,7 +148,6 @@ html, body {
 }
 .header__logo {
   color: #FFFFFF;
-  font-family: "Montserrat", sans-serif;
   font-size: 16px;
   font-weight: 700;
   text-transform: uppercase;
@@ -140,7 +156,6 @@ html, body {
   background: none;
   border: none;
   color: #FFFFFF;
-  font-family: "Montserrat", sans-serif;
   font-size: 16px;
   font-weight: 700;
   text-transform: uppercase;
@@ -158,7 +173,6 @@ html, body {
 
 .info-section {
   padding: 60px 0;
-  background-color: #161616;
   border-bottom: 1px solid #6C6C6C;
 }
 .info-section__grid {
@@ -166,94 +180,40 @@ html, body {
   flex-direction: column;
   gap: 30px;
 }
-.info-section__left-column .section-label {
-  font-family: "Montserrat", sans-serif;
+.info-section .section-label {
   font-size: 13px;
   color: #FF2A2A;
   text-transform: uppercase;
   letter-spacing: 0.1em;
 }
-.info-section__right-column .main-text {
-  font-family: "Roboto Mono", monospace;
-  font-weight: 500;
+.info-section .main-text {
   font-size: 16px;
   line-height: 1.3;
   color: #FFFFFF;
   margin-bottom: 40px;
   font-weight: 200;
 }
-.info-section__right-column .red-line-block {
-  border-left: 3px solid #FF2A2A;
+.info-section .red-line-block {
+  border-left: 2px solid #FF2A2A;
   padding-left: 15px;
 }
-.info-section__right-column .red-line-block p {
-  font-family: "Roboto Mono", monospace;
+.info-section p {
   font-size: 19px;
   color: #FFFFFF;
-  text-transform: uppercase;
-  margin-bottom: 8px;
+  margin-bottom: -15px;
   line-height: 1.2;
   font-weight: 400;
 }
-.info-section__right-column .red-line-block p:last-child {
+.info-section:last-child {
   margin-bottom: 0;
 }
 
 .info-block {
   padding: 60px 0;
-  background-color: #161616;
-}
-.info-block__inner {
-  display: flex;
-  flex-direction: column;
-  gap: 40px;
-}
-.info-block__inner .section-status {
-  font-family: "Roboto Mono", monospace;
-  font-size: 13px;
-  color: #FF2A2A;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-.info-block__inner .timer {
-  display: flex;
-  flex-direction: row;
-  align-items: flex-start;
-  gap: 15px;
-  justify-content: center;
-}
-.info-block__inner .timer__box {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-.info-block__inner .timer__number {
-  color: #FFFFFF;
-  font-size: 40px;
-  font-family: "Roboto Mono", monospace;
-  font-weight: 200;
-}
-.info-block__inner .timer__text {
-  color: #FF2A2A;
-  font-size: 16px;
-  font-family: "Montserrat", sans-serif;
-  padding-top: 10px;
-}
-.info-block__inner .timer__sep {
-  color: #FF2A2A;
-  font-size: 30px;
-  font-family: "Montserrat", sans-serif;
-  padding-top: 5px;
-}
-
-.info-block {
-  padding: 60px 0;
-  background-color: #161616;
 }
 .info-block__left {
   color: #FF2A2A;
   font-size: 13px;
-  font-family: "Roboto Mono", monospace;
   padding-top: 10px;
   font-weight: 200;
   text-transform: uppercase;
@@ -265,6 +225,46 @@ html, body {
 }
 .info-block__content {
   width: 100%;
+}
+.info-block__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.info-block__box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.section-status {
+  font-size: 13px;
+  color: #FF2A2A;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.timer {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 15px;
+  justify-content: center;
+}
+.timer__number {
+  color: #FFFFFF;
+  font-size: 40px;
+  font-weight: 200;
+}
+.timer__text {
+  color: #FF2A2A;
+  font-size: 16px;
+  padding-top: 10px;
+}
+.timer__sep {
+  color: #FF2A2A;
+  font-size: 30px;
+  padding-top: 5px;
 }
 
 .citizen-menu__list {
@@ -291,13 +291,11 @@ html, body {
 }
 .citizen-menu__number {
   color: #FF2A2A;
-  font-family: "Montserrat", sans-serif;
   font-size: 16px;
   min-width: 50px;
 }
 .citizen-menu__text {
   color: #FFFFFF;
-  font-family: "Roboto Mono", monospace;
   font-size: 18px;
   text-transform: uppercase;
   letter-spacing: 1px;
@@ -309,7 +307,6 @@ html, body {
   background: transparent;
   text-decoration: none;
   text-transform: uppercase;
-  font-family: "Montserrat", sans-serif;
   font-size: 14px;
   transition: all 0.3s ease;
   cursor: pointer;
@@ -335,29 +332,22 @@ html, body {
 .active-zones {
   padding-bottom: 60px;
   padding-top: 60px;
-  background-color: #161616;
 }
 .active-zones__header {
   display: flex;
   flex-direction: column;
 }
 .active-zones__title {
-  font-family: "Roboto Mono", monospace;
   font-size: 40px;
   font-weight: 300;
   line-height: normal;
   color: #FFFFFF;
-}
-.active-zones__title .active-zones__subtitle {
-  color: #FF2A2A;
-  display: block;
 }
 .active-zones__meta {
   font-size: 16px;
   font-weight: 300;
   color: #6C6C6C;
   line-height: 22px;
-  font-family: "Roboto Mono", monospace;
 }
 .active-zones__map-container {
   margin-top: 20px;
@@ -369,8 +359,12 @@ html, body {
   margin-top: 35px;
 }
 
+.active-zones__subtitle {
+  color: #FF2A2A;
+  display: block;
+}
+
 .footer {
-  background-color: #161616;
   border-top: 1px solid rgba(108, 108, 108, 0.1);
   padding: 60px 0 30px;
 }
@@ -378,23 +372,6 @@ html, body {
   display: flex;
   flex-direction: column;
   gap: 40px;
-}
-.footer__info .footer__logo {
-  display: block;
-  font-size: 40px;
-  font-weight: 200;
-  color: #FF2A2A;
-  font-family: "Roboto Mono", monospace;
-  margin-bottom: 20px;
-}
-.footer__info .footer__address, .footer__info .footer__phone {
-  font-size: 16px;
-  font-weight: 200;
-  color: #FFFFFF;
-  font-family: "Roboto Mono", monospace;
-  font-style: normal;
-  line-height: 1.4;
-  margin-bottom: 15px;
 }
 .footer__block .footer__title {
   color: #FF2A2A;
@@ -412,11 +389,14 @@ html, body {
   margin-bottom: 12px;
   color: #FFFFFF;
   font-size: 16px;
+  font-weight: 200;
+  line-height: 1.4;
 }
 .footer__list li a {
   color: #FFFFFF;
   text-decoration: none;
   transition: 0.3s;
+  font-weight: 200;
 }
 .footer__list li a:hover {
   opacity: 0.7;
@@ -433,11 +413,9 @@ html, body {
 .footer__copyright {
   color: #6C6C6C;
   font-size: 13px;
-  font-family: "Roboto Mono", monospace;
 }
 .footer__status {
   font-size: 16px;
-  font-family: "Roboto Mono", monospace;
   display: flex;
   align-items: center;
   color: #6C6C6C;
@@ -449,13 +427,48 @@ html, body {
   height: 8px;
   border-radius: 50%;
   margin-right: 10px;
+  animation: pulse-dot 2s infinite;
 }
 
+.footer__logo {
+  display: block;
+  font-size: 40px;
+  font-weight: 200;
+  color: #FF2A2A;
+  margin-bottom: 20px;
+}
+
+.footer__address, .footer__phone {
+  font-size: 16px;
+  font-weight: 200;
+  color: #FFFFFF;
+  line-height: 1.4;
+  margin-bottom: 15px;
+}
+
+@keyframes pulse-dot {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.5;
+    box-shadow: 0 0 0 0 rgba(255, 42, 42, 0.7);
+  }
+  50% {
+    transform: scale(1.3);
+    opacity: 1;
+    box-shadow: 0 0 8px 3px rgba(255, 42, 42, 0.7);
+  }
+  100% {
+    transform: scale(0.9);
+    opacity: 0.5;
+    box-shadow: 0 0 0 0 rgba(255, 42, 42, 0);
+  }
+}
 .accordion {
   border-top: 1px solid #6C6C6C;
   margin-top: 0px;
-  background-color: #161616;
   padding: 0 20px;
+  border-bottom: 2px solid #6C6C6C;
+  padding-bottom: 2px;
 }
 .accordion__item {
   border-top: 1px solid #6C6C6C;
@@ -477,14 +490,12 @@ html, body {
 }
 .accordion__number {
   color: #FF2A2A;
-  font-family: "Roboto Mono", monospace;
   font-size: 28px;
   font-weight: 300;
   margin-right: 30px;
 }
 .accordion__title {
   color: #FFFFFF;
-  font-family: "Roboto Mono", monospace;
   font-size: 21px;
   font-weight: 300;
   flex-grow: 1;
@@ -499,17 +510,17 @@ html, body {
   padding-left: 45px;
 }
 .accordion__content p {
-  background-color: #161616;
   color: #FFFFFF;
-  font-family: "Roboto Mono", monospace;
   font-size: 16px;
   font-weight: 100;
   line-height: 1.5;
+  border-left: 1px solid #FF2A2A;
+  padding-left: 15px;
+  max-width: 650px;
 }
 
 .cta {
-  padding: 100px 0;
-  background-color: #161616;
+  padding: 60px 0 40px;
   border-top: 1px solid rgba(108, 108, 108, 0.1);
 }
 .cta__grid {
@@ -518,7 +529,6 @@ html, body {
   gap: 40px;
 }
 .cta__title {
-  font-family: "Montserrat", sans-serif;
   font-weight: 400;
   font-size: 40px;
   line-height: 1.3;
@@ -531,7 +541,6 @@ html, body {
 }
 .cta__button {
   display: inline-block;
-  font-family: "Montserrat", sans-serif;
   font-size: 18px;
   color: #FF2A2A;
   text-decoration: none;
@@ -553,7 +562,6 @@ html, body {
   gap: 10px;
 }
 .cta__stats-item .cta__stats-number {
-  font-family: "Montserrat", sans-serif;
   font-size: 28px;
   font-weight: 600;
   color: #FFFFFF;
@@ -562,16 +570,13 @@ html, body {
   color: #FF2A2A;
 }
 .cta__stats-item .cta__stats-label {
-  font-family: "Roboto Mono", monospace;
   font-size: 16px;
   font-weight: 400;
   color: #6C6C6C;
 }
 
 .chrono {
-  background-color: #161616;
-  padding-top: 60px;
-  padding-bottom: 40px;
+  padding: 80px 0 85px;
   border-bottom: 1px solid #6C6C6C;
 }
 .chrono .section-status {
@@ -589,16 +594,20 @@ html, body {
   flex-direction: column;
   gap: 12px;
   max-width: 393px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #6C6C6C;
+}
+.chrono__list .chrono__item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
 }
 .chrono__list .chrono__item .chrono__time {
-  font-family: "Roboto Mono", monospace;
   font-weight: 600;
   font-size: 23px;
   color: #FFFFFF;
   line-height: 1.3;
 }
 .chrono__list .chrono__item .chrono__title {
-  font-family: "Roboto Mono", monospace;
   font-weight: 400;
   font-size: 19px;
   color: #FFFFFF;
@@ -607,19 +616,19 @@ html, body {
 }
 .chrono__list .chrono__item .chrono__description {
   color: #6C6C6C;
-  font-family: "Roboto Mono", monospace;
   font-weight: 400;
   font-size: 16px;
   line-height: 1.3;
 }
 .chrono__preview {
   margin-top: 55px;
+  padding-top: 40px;
+  border-top: 1px solid #6C6C6C;
 }
 .chrono__preview .section-status {
   margin-bottom: 30px;
 }
 .chrono__preview-title {
-  font-family: "Montserrat", sans-serif;
   font-size: 40px;
   line-height: 1.3;
   font-weight: 400;
@@ -627,4 +636,10 @@ html, body {
   text-transform: uppercase;
   max-width: 400px;
   margin-bottom: 50px;
+}
+.chrono__img {
+  margin-top: 30px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
 }/*# sourceMappingURL=app.css.map */

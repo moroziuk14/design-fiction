@@ -1,25 +1,17 @@
 .active-zones {
     padding-bottom: 60px;
     padding-top: 60px;
-    background-color: $bg-color;
-
     &__header {
         display: flex;
         flex-direction: column;
     }
 
     &__title {
-        font-family: $font-main;
+        
         font-size: 40px;
         font-weight: 300;
         line-height: normal;
         color: $white;
-        
-
-        .active-zones__subtitle {
-            color:$red ;
-            display: block;
-        }
     }
 
     &__meta {
@@ -27,7 +19,7 @@
         font-weight: 300;
         color: $gray;
         line-height: 22px;
-        font-family: $font-main;
+        
     }
 
     &__map-container {
@@ -41,3 +33,8 @@
         margin-top: 35px;
     }
 }
+
+.active-zones__subtitle {
+            color:$red ;
+            display: block;
+        }

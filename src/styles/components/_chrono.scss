@@ -1,7 +1,6 @@
 .chrono {
-    background-color: $bg-color ;
-    padding-top: 60px;
-    padding-bottom: 40px;
+    
+    padding: 80px 0 85px;
     border-bottom: 1px solid $gray;
 
     .section-status {
@@ -23,8 +22,20 @@
             gap: 12px;
             max-width: 393px;
 
+            padding-bottom: 40px;
+            border-bottom: 1px solid $gray; 
+            
+            
+            &:last-child {
+                border-bottom: none;
+                padding-bottom: 0;
+            }
+
+
+
+
             .chrono__time {
-                font-family: $font-main;
+                
                 font-weight: 600;
                 font-size: 23px;
                 color: $white;
@@ -32,7 +43,7 @@
             }
 
             .chrono__title {
-                font-family: $font-main;
+                
                 font-weight: 400;
                 font-size: 19px;
                 color: $white;
@@ -43,7 +54,7 @@
 
             .chrono__description {
                 color: $gray;
-                font-family: $font-main;
+                
                 font-weight: 400;
                 font-size: 16px;
                 line-height: 1.3;
@@ -57,13 +68,17 @@
 
     &__preview {
         margin-top: 55px; 
-        
+        padding-top: 40px; 
+        border-top: 1px solid $gray;
+
+
         .section-status {
             margin-bottom: 30px;
         }
 
+
         &-title {
-            font-family: $font-mono; 
+            
             font-size: 40px;         
             line-height: 1.3;
             font-weight: 400;
@@ -73,4 +88,14 @@
             margin-bottom: 50px;
         }
     }
+
+    &__img{
+        margin-top: 30px; 
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        }
+
+
+
 }
