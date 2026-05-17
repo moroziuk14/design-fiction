@@ -36,6 +36,11 @@
         letter-spacing: 0; 
         font-weight: 300;
         text-transform: uppercase;
+
+            @media (min-width: 1024px) {
+            display: none;
+        }
+
     }
 
     &__accent-grey {
