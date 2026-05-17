@@ -383,9 +383,22 @@ p {
   padding-bottom: 60px;
   padding-top: 60px;
 }
+@media (min-width: 1024px) {
+  .active-zones {
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+}
 .active-zones__header {
   display: flex;
   flex-direction: column;
+}
+@media (min-width: 1024px) {
+  .active-zones__header {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
 }
 .active-zones__title {
   font-size: 40px;
@@ -393,20 +406,44 @@ p {
   line-height: normal;
   color: #FFFFFF;
 }
+@media (min-width: 1024px) {
+  .active-zones__title {
+    font-size: 75px;
+    line-height: 1.1;
+  }
+}
 .active-zones__meta {
   font-size: 16px;
   font-weight: 300;
   color: #6C6C6C;
   line-height: 22px;
 }
+@media (min-width: 1024px) {
+  .active-zones__meta {
+    text-align: right;
+    max-width: 250px;
+  }
+}
 .active-zones__map-container {
   margin-top: 20px;
+}
+@media (min-width: 1024px) {
+  .active-zones__map-container {
+    margin-top: 80px;
+    display: flex;
+    justify-content: center;
+  }
 }
 .active-zones__map-image {
   width: 100%;
   max-width: 1000px;
   height: auto;
   margin-top: 35px;
+}
+@media (min-width: 1024px) {
+  .active-zones__map-image {
+    margin-top: 0;
+  }
 }
 
 .active-zones__subtitle {

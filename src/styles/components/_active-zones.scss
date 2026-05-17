@@ -1,9 +1,24 @@
 .active-zones {
     padding-bottom: 60px;
     padding-top: 60px;
+
+    @media (min-width: 1024px) {
+        padding-top: 120px;
+        padding-bottom: 120px;
+    }
+
+
     &__header {
         display: flex;
         flex-direction: column;
+
+        @media (min-width: 1024px) {
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: flex-end; 
+        }
+
+
     }
 
     &__title {
@@ -12,6 +27,12 @@
         font-weight: 300;
         line-height: normal;
         color: $white;
+
+        @media (min-width: 1024px) {
+            font-size: 75px; 
+            line-height: 1.1;
+        }
+
     }
 
     &__meta {
@@ -19,11 +40,23 @@
         font-weight: 300;
         color: $gray;
         line-height: 22px;
+
+        @media (min-width: 1024px) {
+            text-align: right;
+            max-width: 250px; 
+        }
+
         
     }
 
     &__map-container {
         margin-top: 20px;
+
+        @media (min-width: 1024px) {
+            margin-top: 80px;
+            display: flex;
+            justify-content: center;
+        }
     }
 
     &__map-image {
@@ -31,6 +64,11 @@
         max-width: 1000px; 
         height: auto;
         margin-top: 35px;
+
+        @media (min-width: 1024px) {
+            margin-top: 0; 
+        }
+
     }
 }
 
