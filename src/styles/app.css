@@ -295,16 +295,34 @@ p {
 .citizen-menu__link:hover {
   opacity: 0.7;
 }
+@media (min-width: 1024px) {
+  .citizen-menu__link {
+    padding: 40px 0;
+    gap: 40px;
+  }
+}
 .citizen-menu__number {
   color: #FF2A2A;
   font-size: 16px;
   min-width: 50px;
+}
+@media (min-width: 1024px) {
+  .citizen-menu__number {
+    font-size: 30px;
+    min-width: 80px;
+  }
 }
 .citizen-menu__text {
   color: #FFFFFF;
   font-size: 18px;
   text-transform: uppercase;
   letter-spacing: 1px;
+}
+@media (min-width: 1024px) {
+  .citizen-menu__text {
+    font-size: 30px;
+    font-weight: 300;
+  }
 }
 
 .btn-action {
