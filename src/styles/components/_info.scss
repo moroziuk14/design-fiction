@@ -114,22 +114,77 @@
     gap: 15px;
     justify-content: center;
 
+        @media (min-width: 768px) {
+        gap: 40px;
+        }
+
+        @media (min-width: 1024px) {
+        gap: 80px;
+    }
+
+
+
+    &__box {
+        display: flex;
+        flex-direction: column;
+        align-items: center; 
+    }
+
         &__number{
         color: $white;
         font-size: 40px;
         font-weight: 200;
+
+            @media (min-width: 768px) {
+            font-size: 90px;
+            font-weight: 200;
+        }
+
+            @media (min-width: 1024px) {
+                font-size: 130px; 
+                font-weight: 200;
+            }
+
+
         }
 
         &__text{
         color: $red;
         font-size: 16px;
         padding-top: 10px;
+
+            @media (min-width: 768px) {
+            font-size: 15px;
+            padding-top: 15px;
+            font-weight: 200;
+        }
+
+            @media (min-width: 1024px) {
+                font-size: 18px;
+                padding-top: 20px;
+                letter-spacing: 2px; 
+                font-weight: 200;
+            }
+    
         }
 
         &__sep { 
         color: $red;
         font-size: 30px; 
         padding-top: 5px; 
+
+            @media (min-width: 768px) {
+            font-size: 52px; 
+            padding-top: 15px; 
+            font-weight: 200;
+        }
+
+            @media (min-width: 1024px) {
+                font-size: 95px; 
+                padding-top: 25px; 
+                font-weight: 200;
+            }
+
         }
 
   }
@@ -186,7 +241,7 @@
             @media (min-width: 1024px) {
                     font-size: 30px;
                     min-width: 80px;
-                 }
+            }
 
     }
 
@@ -204,7 +259,7 @@
             @media (min-width: 1024px) {
                     font-size: 30px;
                     font-weight: 300;
-                 }
+            }
 
     }
 }
@@ -266,7 +321,7 @@
             height: auto; 
             display: block; 
             filter: brightness(0.8); 
-    }
+        }
 
         &__item {
             position: relative; 
