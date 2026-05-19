@@ -252,6 +252,7 @@ p {
   margin-bottom: 0;
 }
 
+/*page 4 routine*/
 .info-block {
   padding: 60px 0;
 }
@@ -281,6 +282,7 @@ p {
   align-items: center;
 }
 
+/* titre rouge sur les pages*/
 .section-status {
   font-size: 13px;
   color: #FF2A2A;
@@ -301,6 +303,7 @@ p {
   }
 }
 
+/*page 1 timer*/
 .timer {
   display: flex;
   flex-direction: row;
@@ -380,6 +383,7 @@ p {
   }
 }
 
+/*page 1 navigation*/
 .citizen-menu__list {
   list-style: none;
   padding: 0;
@@ -449,6 +453,7 @@ p {
   }
 }
 
+/*page 4 routine*/
 .btn-action {
   display: inline-block;
   padding: 12px 20px;
@@ -477,6 +482,7 @@ p {
   color: #FFFFFF;
 }
 
+/*page 4 routine photos*/
 .statut-gallery {
   position: relative;
   padding: 60px 0;
