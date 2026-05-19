@@ -1,3 +1,6 @@
+
+/*page routine */
+
 .hero  {
     position: relative;
     width: 100%;
@@ -19,11 +22,9 @@
     &__invisible {
 
         display: none; 
-
     }
 
     &__title {
-
     font-weight: 500; 
     font-size: 83px; 
     line-height: 1.2; 
@@ -61,7 +62,6 @@
         margin-top: -35px; 
         
         p {
-            
             font-size: 16px;
             line-height: 1.5;
             color: $white;
@@ -74,8 +74,6 @@
                 font-size: 21px;
                 max-width: 700px;
             }
-
-
         }
 
         a {
@@ -85,18 +83,21 @@
             color: $red;
             text-decoration: none;
             text-transform: uppercase;
-            
             font-size: 14px;
             transition: all 0.3s ease;
 
-            &:hover {
-                background-color: $red;
-                color: $white;
-            }
+                &:hover {
+                    background-color: $red;
+                    color: $white;
+                }
         }
     } 
 }
 
+
+
+
+/*page protocole */
 
  .rules-hero {
     padding: 80px 0px 40px; 
@@ -129,12 +130,9 @@
             font-size: 18px; 
             margin-bottom: 40px;
             }
-
-
     }
 
     &__title {
-        
         font-weight: 500; 
         font-size: 52px; 
         line-height: 1.1; 
@@ -153,7 +151,6 @@
     }
 
     &__subtitle {
-       
         font-size: 16px;
         color: $white;
         text-transform: uppercase;
@@ -162,8 +159,7 @@
         @media (min-width: 1024px) {
             font-size: 21px; 
             line-height: 1;
-            
-            }
+        }
 
         
     }
