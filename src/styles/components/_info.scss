@@ -4,12 +4,39 @@
     padding-bottom: 20px;
     border-bottom: 1px solid $gray;
 
+
+    @media (min-width: 1024px) {
+        padding-top: 100px;
+        padding-bottom: 80px;
+    }
+
         &__grid {
             display: flex;
             flex-direction: column; 
             gap: 30px; 
+
+            @media (min-width: 1024px) {
+            flex-direction: row;       
+            align-items: flex-start;    
+            gap: 100px;              
         }
 
+    }
+
+            &__left-column {
+            @media (min-width: 1024px) {
+                flex: 0 0 250px; 
+            }
+        }
+
+        &__right-column {
+            @media (min-width: 1024px) {
+                flex: 1; 
+                max-width: 750px; 
+            }
+        }
+
+    
 
 
         .section-label {
@@ -26,6 +53,13 @@
             color: $white;
             margin-bottom: 40px;
             font-weight: 200;
+
+            @media (min-width: 1024px) {
+            font-size: 21px; 
+            font-weight: 200;
+
+         }
+
         }
 
         .red-line-block {
@@ -36,9 +70,19 @@
         p {
             font-size: 19px;
             color: $white;
-            margin-bottom: -15px;
+            margin-bottom: 12px;
             line-height: 1.2;
             font-weight: 400;
+            font-style: italic;
+            
+
+            @media (min-width: 1024px) {
+                font-size: 25px; 
+                margin-bottom: 20px;
+                font-style: italic;
+            }
+
+
         }
 
             &:last-child {
@@ -253,11 +297,11 @@
 
 
             @media (min-width: 768px) {
-                font-size: 26px; 
+                font-size: 21px; 
             }
 
             @media (min-width: 1024px) {
-                    font-size: 30px;
+                    font-size: 25px;
                     font-weight: 300;
             }
 

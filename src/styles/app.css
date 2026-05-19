@@ -181,10 +181,34 @@ p {
   padding-bottom: 20px;
   border-bottom: 1px solid #6C6C6C;
 }
+@media (min-width: 1024px) {
+  .info-section {
+    padding-top: 100px;
+    padding-bottom: 80px;
+  }
+}
 .info-section__grid {
   display: flex;
   flex-direction: column;
   gap: 30px;
+}
+@media (min-width: 1024px) {
+  .info-section__grid {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 100px;
+  }
+}
+@media (min-width: 1024px) {
+  .info-section__left-column {
+    flex: 0 0 250px;
+  }
+}
+@media (min-width: 1024px) {
+  .info-section__right-column {
+    flex: 1;
+    max-width: 750px;
+  }
 }
 .info-section .section-label {
   font-size: 13px;
@@ -199,6 +223,12 @@ p {
   margin-bottom: 40px;
   font-weight: 200;
 }
+@media (min-width: 1024px) {
+  .info-section .main-text {
+    font-size: 21px;
+    font-weight: 200;
+  }
+}
 .info-section .red-line-block {
   border-left: 2px solid #FF2A2A;
   padding-left: 15px;
@@ -206,9 +236,17 @@ p {
 .info-section p {
   font-size: 19px;
   color: #FFFFFF;
-  margin-bottom: -15px;
+  margin-bottom: 12px;
   line-height: 1.2;
   font-weight: 400;
+  font-style: italic;
+}
+@media (min-width: 1024px) {
+  .info-section p {
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-style: italic;
+  }
 }
 .info-section:last-child {
   margin-bottom: 0;
@@ -401,12 +439,12 @@ p {
 }
 @media (min-width: 768px) {
   .citizen-menu__text {
-    font-size: 26px;
+    font-size: 21px;
   }
 }
 @media (min-width: 1024px) {
   .citizen-menu__text {
-    font-size: 30px;
+    font-size: 25px;
     font-weight: 300;
   }
 }
