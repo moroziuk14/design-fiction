@@ -792,6 +792,17 @@ p {
   border-bottom: 2px solid #6C6C6C;
   padding-bottom: 2px;
 }
+@media (min-width: 768px) {
+  .accordion {
+    padding: 0 40px;
+  }
+}
+@media (min-width: 1024px) {
+  .accordion {
+    margin: 5px 0;
+    padding: 0;
+  }
+}
 .accordion__item {
   border-top: 1px solid #6C6C6C;
 }
@@ -810,11 +821,33 @@ p {
   cursor: pointer;
   list-style: none;
 }
+@media (min-width: 768px) {
+  .accordion__header {
+    padding: 0 40px;
+  }
+}
+@media (min-width: 1024px) {
+  .accordion__header {
+    padding: 40px 0;
+  }
+}
 .accordion__number {
   color: #FF2A2A;
   font-size: 28px;
   font-weight: 300;
   margin-right: 30px;
+}
+@media (min-width: 768px) {
+  .accordion__number {
+    font-size: 44px;
+    margin-right: 45px;
+  }
+}
+@media (min-width: 1024px) {
+  .accordion__number {
+    font-size: 52px;
+    margin-right: 60px;
+  }
 }
 .accordion__title {
   color: #FFFFFF;
@@ -822,14 +855,46 @@ p {
   font-weight: 300;
   flex-grow: 1;
 }
+@media (min-width: 768px) {
+  .accordion__title {
+    font-size: 25px;
+  }
+}
+@media (min-width: 1024px) {
+  .accordion__title {
+    font-size: 30px;
+  }
+}
 .accordion__icon {
   font-size: 24px;
   color: #FFFFFF;
   transition: 0.3s;
 }
+@media (min-width: 768px) {
+  .accordion__icon {
+    font-size: 30px;
+  }
+}
+@media (min-width: 1024px) {
+  .accordion__icon {
+    font-size: 36px;
+  }
+}
 .accordion__content {
   padding-bottom: 25px;
   padding-left: 45px;
+}
+@media (min-width: 768px) {
+  .accordion__content {
+    padding-left: 65px;
+    padding-bottom: 35px;
+  }
+}
+@media (min-width: 1024px) {
+  .accordion__content {
+    padding-bottom: 50px;
+    padding-left: 90px;
+  }
 }
 .accordion__content p {
   color: #FFFFFF;
@@ -839,6 +904,20 @@ p {
   border-left: 1px solid #FF2A2A;
   padding-left: 15px;
   max-width: 650px;
+}
+@media (min-width: 768px) {
+  .accordion__content p {
+    font-size: 18px;
+    padding-left: 20px;
+    max-width: 800px;
+  }
+}
+@media (min-width: 1024px) {
+  .accordion__content p {
+    font-size: 21px;
+    padding-left: 30px;
+    max-width: 1024px;
+  }
 }
 
 .cta {
