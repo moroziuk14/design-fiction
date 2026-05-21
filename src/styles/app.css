@@ -672,6 +672,7 @@ p {
     flex-wrap: nowrap;
     justify-content: space-between;
     align-items: flex-start;
+    padding: 70px 0 30px;
   }
 }
 .footer__block .footer__title {
@@ -683,7 +684,7 @@ p {
 }
 @media (min-width: 768px) and (max-width: 1023px) {
   .footer__block {
-    width: 45%;
+    width: 45px;
   }
 }
 .footer__list {
@@ -729,6 +730,7 @@ p {
     justify-content: space-between;
     align-items: center;
     margin-top: 60px;
+    padding: 30px 0 30px;
   }
 }
 .footer__copyright {
@@ -795,12 +797,13 @@ p {
 @media (min-width: 768px) {
   .accordion {
     padding: 0 40px;
+    padding: 140px 0 120px;
   }
 }
 @media (min-width: 1024px) {
   .accordion {
     margin: 5px 0;
-    padding: 0;
+    padding: 160px 0 140px;
   }
 }
 .accordion__item {
@@ -916,7 +919,7 @@ p {
   .accordion__content p {
     font-size: 21px;
     padding-left: 30px;
-    max-width: 1024px;
+    max-width: 750px;
   }
 }
 
@@ -924,14 +927,35 @@ p {
   padding: 60px 0 40px;
   border-top: 1px solid rgba(108, 108, 108, 0.1);
 }
+@media (min-width: 768px) {
+  .cta {
+    padding: 120px 0 100px;
+  }
+}
+@media (min-width: 1024px) {
+  .cta {
+    padding: 160px 0 140px;
+  }
+}
 .cta__grid {
   display: flex;
   flex-direction: column;
   gap: 40px;
 }
+@media (min-width: 768px) {
+  .cta__grid {
+    flex-direction: column;
+  }
+}
+@media (min-width: 1024px) {
+  .cta__grid {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
 .cta__title {
   font-weight: 400;
-  font-size: 40px;
+  font-size: 44px;
   line-height: 1.3;
   color: #FFFFFF !important;
   text-transform: uppercase;
@@ -940,8 +964,19 @@ p {
 .cta__title .accent-red {
   color: #FF2A2A !important;
 }
+@media (min-width: 768px) {
+  .cta__title {
+    font-size: 52px;
+  }
+}
+@media (min-width: 1024px) {
+  .cta__title {
+    font-size: 63px;
+  }
+}
 .cta__button {
   display: inline-block;
+  margin-top: 210px;
   font-size: 18px;
   color: #FF2A2A;
   text-decoration: none;
@@ -950,7 +985,7 @@ p {
 }
 .cta__button:hover {
   opacity: 0.7;
-  transform: translateX(10px);
+  transform: translateY(-5px);
 }
 .cta__stats {
   display: flex;

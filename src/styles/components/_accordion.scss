@@ -8,11 +8,12 @@
 
         @media (min-width: 768px) {
         padding: 0 40px; 
+        padding: 140px 0 120px;
         }
 
         @media (min-width: 1024px) {
         margin: 5px 0;
-        padding: 0;
+        padding: 160px 0 140px;
         }
 
 
@@ -32,7 +33,6 @@
                 }
             }
         }
-
 
 
     &__header {
@@ -73,11 +73,10 @@
     }
 
     &__title {
-         color: $white;
-         font-size: 21px;
-         font-weight: 300;
-         flex-grow: 1;
-
+        color: $white;
+        font-size: 21px;
+        font-weight: 300;
+        flex-grow: 1;
 
              @media (min-width: 768px) {
                 font-size: 25px;
@@ -109,8 +108,8 @@
 
 
             @media (min-width: 768px) {
-                    padding-left: 65px;
-                    padding-bottom: 35px;
+                padding-left: 65px;
+                padding-bottom: 35px;
 
             }
 
@@ -134,14 +133,14 @@
                     font-size: 18px;
                     padding-left: 20px;
                     max-width: 800px;
-            }
+                }
 
 
                 @media (min-width: 1024px) {
                     font-size: 21px;
                     padding-left: 30px;
-                    max-width: 1024px;
-            }
+                    max-width: 750px;
+                }
 
         }
     }
