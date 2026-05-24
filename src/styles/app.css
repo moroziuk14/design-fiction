@@ -336,6 +336,7 @@ p {
   letter-spacing: 1.3px;
   display: inline-block;
   font-weight: 200;
+  white-space: nowrap;
 }
 @media (min-width: 768px) {
   .section-status,
@@ -347,14 +348,14 @@ p {
 @media (min-width: 1024px) {
   .section-status,
   .section-label {
-    padding-bottom: 25px;
+    padding-bottom: 15px;
     font-size: 16px;
     padding-top: 80px;
   }
 }
 
 .section-label {
-  padding-top: 0;
+  padding-top: 82px;
 }
 
 /*page 1 timer*/
@@ -688,7 +689,7 @@ p {
 }
 @media (min-width: 768px) and (max-width: 1023px) {
   .footer__block {
-    width: 45px;
+    width: 45%;
   }
 }
 .footer__list {
