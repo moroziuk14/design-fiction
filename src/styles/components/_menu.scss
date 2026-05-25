@@ -1,0 +1,45 @@
+.menu {
+    position: fixed;
+    top: 0;
+    right: 0; 
+    left: auto; 
+    width: 300px; 
+    height: 100vh;
+    background-color: $bg-color;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    transform: translateX(100%); 
+    transition: transform 0.4s cubic-bezier(0.77, 0, 0.175, 1); 
+
+    &--open {
+        transform: translateX(0); 
+    }
+
+    &__list {
+        list-style: none;
+        padding: 0;
+        text-align: left; 
+        display: flex;
+        flex-direction: column;
+        gap: 30px; 
+        width: 100%;
+        padding-left: 40px; 
+    }
+
+    &__el {
+        a {
+            color: $white;
+            text-decoration: none;
+            font-size: 25px; 
+            text-transform: uppercase;
+            font-weight: 300;
+            transition: color 0.3s ease;
+
+            &:hover {
+                color: $red;
+            }
+        }
+    }
+}
