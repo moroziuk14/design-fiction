@@ -1169,6 +1169,20 @@ p {
   text-transform: uppercase;
   max-width: 400px;
   margin-bottom: 50px;
+  margin-top: 15px;
+}
+@media (min-width: 768px) {
+  .chrono__preview-title {
+    font-size: 44px;
+    white-space: nowrap;
+    margin-top: 25px;
+  }
+}
+@media (min-width: 1024px) {
+  .chrono__preview-title {
+    font-size: 63px;
+    white-space: nowrap;
+  }
 }
 .chrono__img {
   margin-top: 30px;
