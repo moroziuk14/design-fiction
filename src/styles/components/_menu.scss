@@ -3,9 +3,11 @@
     top: 0;
     right: 0; 
     left: auto; 
-    width: 300px; 
+    width: 370px; 
     height: 100vh;
     background-color: $bg-color;
+    box-shadow: -10px 0 30px rgba(34, 30, 30, 0.8);
+    
     display: flex;
     align-items: center;
     justify-content: center;
@@ -17,10 +19,33 @@
         transform: translateX(0); 
     }
 
+    &__close {
+        position: absolute;
+        top: 30px;
+        right: 30px;
+        background: none;
+        border: none;
+        color: $white;
+        opacity: 0.5;
+        font-size: 36px;
+        font-weight: 200;
+        cursor: pointer;
+        padding: 10px;
+        transition: all 0.3s ease;
+
+        &:hover {
+            opacity: 1;
+            color: $red; 
+            transform: rotate(90deg) scale(1.1); 
+        }
+
+    }
+
+
     &__list {
         list-style: none;
         padding: 0;
-        text-align: left; 
+        text-align: center; 
         display: flex;
         flex-direction: column;
         gap: 30px; 
@@ -33,14 +58,16 @@
     &__el {
         a {
             color: $white;
+            display: inline-block;
             text-decoration: none;
             font-size: 25px; 
             text-transform: uppercase;
             font-weight: 300;
-            transition: color 0.3s ease;
+            transition: color 0.3s ease transform 0.3s ease;
 
             &:hover {
                 color: $red;
+                transform: translateX(5px);
             }
         }
     }

@@ -1256,9 +1256,10 @@ p {
   top: 0;
   right: 0;
   left: auto;
-  width: 300px;
+  width: 370px;
   height: 100vh;
   background-color: #161616;
+  box-shadow: -10px 0 30px rgba(34, 30, 30, 0.8);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1269,10 +1270,29 @@ p {
 .menu--open {
   transform: translateX(0);
 }
+.menu__close {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  background: none;
+  border: none;
+  color: #FFFFFF;
+  opacity: 0.5;
+  font-size: 36px;
+  font-weight: 200;
+  cursor: pointer;
+  padding: 10px;
+  transition: all 0.3s ease;
+}
+.menu__close:hover {
+  opacity: 1;
+  color: #FF2A2A;
+  transform: rotate(90deg) scale(1.1);
+}
 .menu__list {
   list-style: none;
   padding: 0;
-  text-align: left;
+  text-align: center;
   display: flex;
   flex-direction: column;
   gap: 30px;
@@ -1281,12 +1301,14 @@ p {
 }
 .menu__el a {
   color: #FFFFFF;
+  display: inline-block;
   text-decoration: none;
   font-size: 25px;
   text-transform: uppercase;
   font-weight: 300;
-  transition: color 0.3s ease;
+  transition: color 0.3s ease transform 0.3s ease;
 }
 .menu__el a:hover {
   color: #FF2A2A;
+  transform: translateX(5px);
 }/*# sourceMappingURL=app.css.map */
