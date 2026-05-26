@@ -1040,11 +1040,6 @@ p {
   flex-direction: column;
   gap: 40px;
 }
-@media (min-width: 768px) {
-  .cta__grid {
-    flex-direction: column;
-  }
-}
 @media (min-width: 1024px) {
   .cta__grid {
     flex-direction: row;
@@ -1095,18 +1090,18 @@ p {
   flex-direction: column;
   gap: 10px;
 }
-.cta__stats-item .cta__stats-number {
+.cta__stats-label {
+  font-size: 16px;
+  font-weight: 400;
+  color: #6C6C6C;
+}
+.cta__stats-number {
   font-size: 28px;
   font-weight: 600;
   color: #FFFFFF;
 }
-.cta__stats-item .cta__stats-number--red {
+.cta__stats-number--red {
   color: #FF2A2A;
-}
-.cta__stats-item .cta__stats-label {
-  font-size: 16px;
-  font-weight: 400;
-  color: #6C6C6C;
 }
 
 .chrono {

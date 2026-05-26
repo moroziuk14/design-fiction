@@ -5,16 +5,15 @@
     border-bottom: 2px solid $gray;
     padding-bottom: 2px;
 
-
-        @media (min-width: 768px) {
+    @media (min-width: 768px) {
         padding: 0 40px; 
         padding: 140px 0 120px;
-        }
+    }
 
-        @media (min-width: 1024px) {
+    @media (min-width: 1024px) {
         margin: 5px 0;
         padding: 160px 0 140px;
-        }
+    }
 
 
     &__item {
@@ -44,13 +43,13 @@
         list-style: none;
 
 
-            @media (min-width: 768px) {
-                 padding: 0 40px; 
-            }
+        @media (min-width: 768px) {
+            padding: 0 40px; 
+        }
 
-            @media (min-width: 1024px) {
-                padding: 40px 0;
-            }
+        @media (min-width: 1024px) {
+            padding: 40px 0;
+        }
     }
 
     &__number {
@@ -59,17 +58,15 @@
          font-weight: 300;
          margin-right: 30px;
 
-            @media (min-width: 768px) {
-                font-size: 44px;
-                margin-right: 45px;
-
-            }
+        @media (min-width: 768px) {
+            font-size: 44px;
+            margin-right: 45px;
+        }
             
-            @media (min-width: 1024px) {
-                font-size: 52px;
-                margin-right: 60px;
-            }
-
+        @media (min-width: 1024px) {
+            font-size: 52px;
+            margin-right: 60px;
+        }
     }
 
     &__title {
@@ -78,13 +75,12 @@
         font-weight: 300;
         flex-grow: 1;
 
-             @media (min-width: 768px) {
-                font-size: 25px;
-            }
-
-            @media (min-width: 1024px) {
-                font-size: 30px;
-            }
+        @media (min-width: 768px) {
+            font-size: 25px;
+        }
+        @media (min-width: 1024px) {
+            font-size: 30px;
+        }
     }
 
     &__icon {
@@ -92,33 +88,28 @@
        color: $white;
        transition: 0.3s;
 
-             @media (min-width: 768px) {
-                font-size: 30px;
-            }
+       @media (min-width: 768px) {
+            font-size: 30px;
+        }
         
-            @media (min-width: 1024px) {
-                font-size: 36px;
-            }
-    
+        @media (min-width: 1024px) {
+            font-size: 36px;
+        }
     }
 
     &__content {
         padding-bottom: 25px;  
         padding-left: 45px;
 
-
-            @media (min-width: 768px) {
-                padding-left: 65px;
-                padding-bottom: 35px;
-
-            }
-
-            @media (min-width: 1024px) {
-                padding-bottom: 50px;  
-                padding-left: 90px;
-            }
+        @media (min-width: 768px) {
+            padding-left: 65px;
+            padding-bottom: 35px;
+        }
+        @media (min-width: 1024px) {
+            padding-bottom: 50px;  
+            padding-left: 90px;
+        }
         
-
 
         p {
             color: $white;
@@ -129,18 +120,17 @@
             padding-left: 15px;
             max-width: 650px;
 
-                @media (min-width: 768px) {
-                    font-size: 18px;
-                    padding-left: 20px;
-                    max-width: 800px;
-                }
+            @media (min-width: 768px) {
+                font-size: 18px;
+                padding-left: 20px;
+                max-width: 800px;
+            }
 
-
-                @media (min-width: 1024px) {
-                    font-size: 21px;
-                    padding-left: 30px;
-                    max-width: 750px;
-                }
+            @media (min-width: 1024px) {
+                font-size: 21px;
+                padding-left: 30px;
+                max-width: 750px;
+            }
 
         }
     }

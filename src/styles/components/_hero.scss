@@ -13,25 +13,24 @@
     border-bottom: 1px solid $gray;
 
 
-        @media (min-width: 1024px) {
-            min-height: 700px; 
-            padding: 140px 0px 80px; 
-        }
+    @media (min-width: 1024px) {
+        min-height: 700px; 
+        padding: 140px 0px 80px; 
+    }
 
     &__image, &__intro,
     &__invisible {
-
         display: none; 
     }
 
     &__title {
-    font-weight: 500; 
-    font-size: 83px; 
-    line-height: 1.2; 
-    letter-spacing: 0.07em; 
-    color: $white;
-    margin: 20px 0;
-    margin-bottom: 55px;
+        font-weight: 500; 
+        font-size: 83px; 
+        line-height: 1.2; 
+        letter-spacing: 0.07em; 
+        color: $white;
+        margin: 20px 0;
+        margin-bottom: 55px;
 
         @media (min-width: 1024px) {
             font-size: 108px; 
@@ -48,7 +47,7 @@
         font-weight: 300;
         text-transform: uppercase;
 
-            @media (min-width: 1024px) {
+        @media (min-width: 1024px) {
             font-size: 18px;
         }
     }
