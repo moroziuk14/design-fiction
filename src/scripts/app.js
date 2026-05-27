@@ -26,14 +26,15 @@ function closeMenu(){
 
 
 //timer
- const targetDate = new Date('2026-09-01T00:00:00').getTime();
+ const targetDate = new Date('2026-09-01T00:00:00').getTime();  
+ //.getTime() - millisecondes depuis le 01.01 1970
 
         function updateTimer() {
-            const now = new Date().getTime();
+            const now = new Date().getTime(); //now - l'heure actuelle
             console.log(now);
-            let diff = targetDate - now;
+            let diff = targetDate - now;  //diff -  la différence entre la date cible et l'heure actuelle
             console.log(diff);
-            if (diff <= 0) return;
+            if (diff <= 0) return; //le temps est écoulé - la fonction arrête
 
             const second = 1000;
             const minute = second * 60;
@@ -42,6 +43,9 @@ function closeMenu(){
             const week = day * 7;
             const month = day * 30.44;
             const year = day * 365.25;
+
+            // combien millisecondes sont contenues dans chaque unité de temps.
+            // le mois (30.44 jours) et l'année (365.25 jours) sont des moyennes
 
             const y = Math.floor(diff / year);
             diff -= y * year;
@@ -56,6 +60,8 @@ function closeMenu(){
             const m = Math.floor(diff / minute);
             diff -= m * minute;
             const s = Math.floor(diff / second);
+
+            //la différence entre 27.05 et  1er septembre
 
            
             document.getElementById('months').innerText = mo;
