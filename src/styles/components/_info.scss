@@ -209,21 +209,21 @@
     white-space: nowrap;
     
 
-                 @media (min-width: 768px) {
-                    padding: 18px 0; 
-                    font-size: 16px; 
-                }
+    @media (min-width: 768px) {
+        padding: 18px 0; 
+        font-size: 16px; 
+    }
 
-                @media (min-width: 1024px) {
-                    padding-bottom: 15px;
-                    font-size: 16px;
-                    padding-top: 80px;
-                 }
+    @media (min-width: 1024px) {
+        padding-bottom: 15px;
+        font-size: 16px;
+        padding-top: 80px;
+    }
 
 }
 
 .section-label {
-        padding-top: 70px; 
+    padding-top: 70px; 
     }
 
 
@@ -235,14 +235,13 @@
     gap: 15px;
     justify-content: center;
 
-        @media (min-width: 768px) {
+    @media (min-width: 768px) {
         gap: 40px;
-        }
-
-        @media (min-width: 1024px) {
-        gap: 80px;
     }
 
+    @media (min-width: 1024px) {
+        gap: 80px;
+    }
 
 
     &__box {
@@ -251,23 +250,21 @@
         align-items: center; 
     }
 
-        &__number{
+    &__number{
         color: $white;
         font-size: 40px;
         font-weight: 200;
 
-            @media (min-width: 768px) {
-            font-size: 90px;
+    @media (min-width: 768px) {
+        font-size: 90px;
+        font-weight: 200;
+    }
+
+    @media (min-width: 1024px) {
+        font-size: 130px; 
             font-weight: 200;
-        }
-
-            @media (min-width: 1024px) {
-                font-size: 130px; 
-                font-weight: 200;
-            }
-
-
-        }
+    }
+}
 
         &__text{
         color: $red;
@@ -311,42 +308,42 @@
 }
 /*page 1 navigation*/
 .citizen-menu {
-        &__list {
+    &__list {
         list-style: none;
         padding: 0;
         margin: 0;
-    }
+}
 
     &__item {
         border-bottom: 1px solid rgba($white, 0.1); 
-    
-                &:first-child {
-                    border-top: 1px solid rgba($white, 0.1);
-                }
+
+        &:first-child {
+            border-top: 1px solid rgba($white, 0.1);
+        }
     }
 
     &__link {
-            display: flex;
-            align-items: center;
-            padding: 20px 0; 
-            gap: 20px;  
-            text-decoration: none;
-            transition: opacity 0.3s;
+        display: flex;
+        align-items: center;
+        padding: 20px 0; 
+        gap: 20px;  
+        text-decoration: none;
+        transition: opacity 0.3s;
 
-                &:hover {
-                    opacity: 0.7;
-                }
+        &:hover {
+            opacity: 0.7;
+        }
 
-                @media (min-width: 768px) {
-                    padding: 30px 0; 
-                    gap: 30px;       
-                }
+        @media (min-width: 768px) {
+            padding: 30px 0; 
+            gap: 30px;       
+        }
 
-                @media (min-width: 1024px) {
-                    padding: 40px 0;
-                    gap: 40px;
-                 }
-    }
+        @media (min-width: 1024px) {
+            padding: 40px 0;
+            gap: 40px;
+        }
+}
 
     &__number {
         color: $red;
@@ -385,8 +382,6 @@
     }
 }
 
-
-
 /*page 4 routine*/
 .btn-action {
     display: inline-block;
@@ -405,13 +400,12 @@
         border-color: $green;
         color: $green;
 
-            &:hover {
-                background-color: $green;
-                color: $black; 
-            }
+        &:hover {
+            background-color: $green;
+            color: $black; 
+         }
     }
 
-    
     &--refuse {
         border-color: $red;
         color: $red;
@@ -434,25 +428,25 @@
     margin-right: 20px;
 
 
-        &__images {
-            display: flex;
-            flex-direction: column; 
-            margin-bottom: 80px;
-        }
+    &__images {
+        display: flex;
+        flex-direction: column; 
+         margin-bottom: 80px;
+    }
 
-        &__img {
-            width: 100%;
-            height: auto; 
-            display: block; 
-            filter: brightness(0.8); 
-        }
+    &__img {
+        width: 100%;
+        height: auto; 
+        display: block; 
+        filter: brightness(0.8); 
+    }
 
-        &__item {
-            position: relative; 
-            width: 100%;
-        }
+    &__item {
+        position: relative; 
+        width: 100%;
+    }
 
-        &__overlay {
+    &__overlay {
         position: absolute;
         top: 0;
         left: 0;
