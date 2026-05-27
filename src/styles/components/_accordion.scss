@@ -2,16 +2,18 @@
     border-top: 1px solid $gray;
     margin-top: 0px;
     padding: 0 20px;
-    border-bottom: 2px solid $gray;
+    border-bottom: 1px solid $gray;
     padding-bottom: 2px;
 
     @media (min-width: 768px) {
-        padding: 140px 40px 120px;
+        padding: 80px 40px 80px;
+        border-top: none;
     }
 
     @media (min-width: 1024px) {
         margin: 5px 0;
-        padding: 160px 0 140px;
+        padding: 60px 0 100px;
+        border-top: none;
     }
 
 
