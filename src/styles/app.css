@@ -216,15 +216,21 @@ p {
 }
 
 .info-section {
-  padding-top: 40px;
+  padding-top: 20px;
   padding-bottom: 20px;
   border-bottom: 1px solid #6C6C6C;
+}
+@media (min-width: 768px) {
+  .info-section {
+    padding-top: 60px;
+    padding-bottom: 30px;
+    border-bottom: none;
+  }
 }
 @media (min-width: 1024px) {
   .info-section {
     padding-top: 40px;
     padding-bottom: 80px;
-    border-bottom: none;
   }
 }
 .info-section__grid {
@@ -239,19 +245,30 @@ p {
 }
 @media (min-width: 1024px) {
   .info-section__grid {
-    flex-direction: row;
     align-items: flex-start;
     gap: 150px;
   }
+}
+.info-section__left-column {
+  padding: 4px 15px 10px 15px;
+  align-self: flex-start;
 }
 @media (min-width: 1024px) {
   .info-section__left-column {
     flex: 0 0 250px;
   }
 }
-@media (min-width: 1024px) {
+.info-section__right-column {
+  max-width: 350px;
+}
+@media (min-width: 768px) {
   .info-section__right-column {
     flex: 1;
+    max-width: 450px;
+  }
+}
+@media (min-width: 1024px) {
+  .info-section__right-column {
     max-width: 550px;
   }
 }
@@ -266,7 +283,6 @@ p {
 @media (min-width: 1024px) {
   .info-section__main-text {
     font-size: 21px;
-    font-weight: 200;
     margin-top: 65px;
   }
 }
@@ -286,7 +302,6 @@ p {
   .info-section__red-line-block p {
     font-size: 30px;
     margin-bottom: 30px;
-    font-style: italic;
   }
 }
 
@@ -407,16 +422,15 @@ p {
 @media (min-width: 768px) {
   .section-status,
   .section-label {
-    padding: 18px 0;
+    padding: 0px 15px 15px;
     font-size: 16px;
   }
 }
 @media (min-width: 1024px) {
   .section-status,
   .section-label {
-    padding-bottom: 15px;
+    padding-bottom: 10px 15px 15px;
     font-size: 16px;
-    padding-top: 80px;
   }
 }
 

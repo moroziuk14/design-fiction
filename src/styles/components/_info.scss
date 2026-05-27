@@ -1,14 +1,18 @@
 
 .info-section {
-    padding-top: 40px;    
+    padding-top: 20px;    
     padding-bottom: 20px;
     border-bottom: 1px solid $gray;
 
+    @media (min-width: 768px) {
+        padding-top: 60px;
+        padding-bottom: 30px;
+        border-bottom: none;
+    }
 
     @media (min-width: 1024px) {
         padding-top: 40px;
         padding-bottom: 80px;
-        border-bottom: none;
     }
 
 &__grid {
@@ -21,23 +25,32 @@
         flex-direction: row; 
     }
 
-     @media (min-width: 1024px) {
-        flex-direction: row;       
+     @media (min-width: 1024px) {   
         align-items: flex-start;    
         gap: 150px;        
     }
 }
 
 &__left-column {
+    padding: 4px 15px 10px 15px;
+    align-self: flex-start;
+
     @media (min-width: 1024px) {
         flex: 0 0 250px; 
+
     }
 }
 
 &__right-column {
-    @media (min-width: 1024px) {
+    max-width: 350px; 
+
+    @media (min-width: 768px) {
         flex: 1; 
-         max-width: 550px; 
+        max-width: 450px; 
+    }
+
+    @media (min-width: 1024px) {
+        max-width: 550px; 
     }
 }
     
@@ -51,7 +64,6 @@
 
      @media (min-width: 1024px) {
         font-size: 21px; 
-        font-weight: 200;
         margin-top: 65px;
     }
 }
@@ -72,11 +84,9 @@
     @media (min-width: 1024px) {
         font-size: 30px; 
         margin-bottom: 30px;
-        font-style: italic;
         }
      }
   }
-
 }
   
 
@@ -201,14 +211,13 @@
     
 
     @media (min-width: 768px) {
-        padding: 18px 0; 
+        padding: 0px 15px 15px; 
         font-size: 16px; 
     }
 
     @media (min-width: 1024px) {
-        padding-bottom: 15px;
+        padding-bottom: 10px 15px 15px;
         font-size: 16px;
-        padding-top: 80px;
     }
 
 }
