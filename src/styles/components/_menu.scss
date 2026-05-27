@@ -2,8 +2,6 @@
     position: fixed;
     top: 0;
     right: 0; 
-    left: auto; 
-    width: 370px; 
     height: 100vh;
     background-color: $bg-color;
     box-shadow: -10px 0 30px rgba(34, 30, 30, 0.8);
@@ -43,12 +41,6 @@
 
     }
 
-
-    &__number {
-        
-    }
-
-
     &__list {
         list-style: none;
         padding: 0;
@@ -60,11 +52,10 @@
         padding-left: 40px; 
     }
 
-    
+    &__el {
 
-    &__ul {
         a {
-            color: $red;
+            color: $white;
             display: inline-block;
             text-decoration: none;
             font-size: 25px; 
@@ -76,6 +67,15 @@
                 color: $red;
                 transform: translateX(5px);
             }
+        }
+
+        &--active {
+           a { 
+            color: $red;
+            font-weight: 400;
+            transform: translateX(5px);
+            pointer-events: none;
+           }
         }
     }
 }

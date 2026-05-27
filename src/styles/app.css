@@ -48,6 +48,10 @@ p {
   padding-right: 20px;
 }
 
+.menu__el--active a {
+  color: red;
+}
+
 .hero, .rules-hero {
   position: relative;
   width: 100%;
@@ -488,9 +492,6 @@ p {
   text-decoration: none;
   transition: opacity 0.3s;
 }
-.citizen-menu__link:hover {
-  opacity: 0.7;
-}
 @media (min-width: 768px) {
   .citizen-menu__link {
     padding: 30px 0;
@@ -525,6 +526,11 @@ p {
   font-size: 18px;
   text-transform: uppercase;
   letter-spacing: 1px;
+}
+.citizen-menu__text:hover {
+  opacity: 1.3;
+  color: #FF2A2A;
+  transition: all 0.6s ease;
 }
 @media (min-width: 768px) {
   .citizen-menu__text {
@@ -1216,8 +1222,6 @@ p {
   position: fixed;
   top: 0;
   right: 0;
-  left: auto;
-  width: 370px;
   height: 100vh;
   background-color: #161616;
   box-shadow: -10px 0 30px rgba(34, 30, 30, 0.8);
@@ -1262,8 +1266,8 @@ p {
   width: 100%;
   padding-left: 40px;
 }
-.menu__ul a {
-  color: #FF2A2A;
+.menu__el a {
+  color: #FFFFFF;
   display: inline-block;
   text-decoration: none;
   font-size: 25px;
@@ -1271,9 +1275,15 @@ p {
   font-weight: 300;
   transition: color 0.3s ease, transform 0.3s ease;
 }
-.menu__ul a:hover {
+.menu__el a:hover {
   color: #FF2A2A;
   transform: translateX(5px);
+}
+.menu__el--active a {
+  color: #FF2A2A;
+  font-weight: 400;
+  transform: translateX(5px);
+  pointer-events: none;
 }
 
 /*page 1 timer*/
