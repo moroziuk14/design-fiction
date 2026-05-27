@@ -430,13 +430,23 @@ p {
 @media (min-width: 1024px) {
   .section-status,
   .section-label {
-    padding-bottom: 10px 15px 15px;
+    padding: 10px 15px 15px;
     font-size: 16px;
   }
 }
 
 .section-label {
-  padding-top: 70px;
+  padding-top: 60px;
+}
+@media (min-width: 768px) {
+  .section-label {
+    padding: 0px 15px 15px;
+  }
+}
+@media (min-width: 1024px) {
+  .section-label {
+    padding: 65px 15px 15px;
+  }
 }
 
 /*page 1 navigation*/
@@ -574,13 +584,6 @@ p {
   align-items: center;
   padding: 0 20px;
   text-align: center;
-}
-.statut-gallery__label {
-  color: #FFFFFF;
-  font-size: 24px;
-  letter-spacing: 0.1em;
-  font-weight: 500;
-  text-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
 }
 
 .active-zones {
@@ -1103,14 +1106,17 @@ p {
   }
 }
 .chrono__preview {
-  margin-top: 55px;
-  padding-top: 40px;
-  border-top: 1px solid #6C6C6C;
+  margin-top: 95px;
+  margin-bottom: 40px;
+}
+@media (min-width: 768px) {
+  .chrono__preview {
+    margin-top: 135px;
+  }
 }
 @media (min-width: 1024px) {
   .chrono__preview {
-    margin-top: 75px;
-    margin-bottom: 45px;
+    margin-top: 175px;
   }
 }
 .chrono__preview-title {
@@ -1120,7 +1126,7 @@ p {
   color: #FFFFFF;
   text-transform: uppercase;
   max-width: 400px;
-  margin-bottom: 50px;
+  margin-bottom: 40px;
   margin-top: 15px;
 }
 @media (min-width: 768px) {
@@ -1134,6 +1140,7 @@ p {
   .chrono__preview-title {
     font-size: 63px;
     white-space: nowrap;
+    margin-top: 35px;
   }
 }
 .chrono__img {
@@ -1183,19 +1190,6 @@ p {
   align-items: center;
   justify-content: center;
   padding: 20px;
-}
-.statut-gallery__label {
-  color: #FFFFFF;
-  font-size: 18px;
-  font-style: italic;
-  font-weight: 300;
-  text-align: center;
-  line-height: 1.3;
-}
-@media (min-width: 1024px) {
-  .statut-gallery__label {
-    font-size: 24px;
-  }
 }
 
 .menu {

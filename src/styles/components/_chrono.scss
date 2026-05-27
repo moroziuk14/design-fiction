@@ -93,17 +93,16 @@
 }
 
 &__preview {
-    margin-top: 55px; 
-    padding-top: 40px; 
-    border-top: 1px solid $gray;
-
+    margin-top: 95px; 
+    margin-bottom: 40px; 
+    
     @media (min-width: 768px) {
-        
+        margin-top: 135px;
     }
 
     @media (min-width: 1024px) {
-       margin-top: 75px;
-       margin-bottom: 45px;
+       margin-top: 175px;
+       
     }
 
 }
@@ -115,7 +114,7 @@
     color: $white;
     text-transform: uppercase;
     max-width: 400px;        
-    margin-bottom: 50px;
+    margin-bottom: 40px;
     margin-top: 15px;
 
     @media (min-width: 768px) {
@@ -127,6 +126,7 @@
     @media (min-width: 1024px) {
         font-size: 63px;
         white-space: nowrap;
+        margin-top: 35px;
     }
 }
 

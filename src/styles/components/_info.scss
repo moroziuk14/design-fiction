@@ -216,14 +216,23 @@
     }
 
     @media (min-width: 1024px) {
-        padding-bottom: 10px 15px 15px;
+        padding: 10px 15px 15px;
         font-size: 16px;
     }
 
 }
 
 .section-label {
-    padding-top: 70px; 
+    padding-top: 60px; 
+
+    @media (min-width: 768px) {
+        padding: 0px 15px 15px; 
+    }
+
+    @media (min-width: 1024px) {
+        padding: 65px 15px 15px;
+    }
+
 }
 
 /*page 1 navigation*/
@@ -374,11 +383,5 @@
         text-align: center; 
     }
 
-    &__label {
-        color: $white;
-        font-size: 24px;
-        letter-spacing: 0.1em;
-        font-weight: 500;
-        text-shadow: 0 0 10px rgba($black, 0.8); 
-    }
+    
 }
