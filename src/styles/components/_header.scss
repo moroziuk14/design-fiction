@@ -8,8 +8,8 @@
     }
 
     @media (min-width: 1024px) {
-            font-size: 18px; 
-            letter-spacing: 1px; 
+        font-size: 18px; 
+        letter-spacing: 1px; 
     }
 
     &__inner {
@@ -28,14 +28,13 @@
 }
 
 .menu-btn { 
-        background: none; 
-        border: none;     
-        color: $white;
-        font-size: 16px;
-        font-weight: 700;
-        text-transform: uppercase;
-        cursor: pointer; 
-        transition: opacity 0.3s ease;
-        position: relative;
-        
-    }
+    background: none; 
+    border: none;     
+    color: $white;
+    font-size: 16px;
+    font-weight: 700;
+    text-transform: uppercase;
+    cursor: pointer; 
+    transition: opacity 0.3s ease;
+    position: relative;
+}

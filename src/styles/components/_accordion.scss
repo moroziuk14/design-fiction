@@ -23,15 +23,14 @@
                 border-top: none; 
         }
         
-
         //quand le menu est ouvert - attribut [open]
         &[open] {
-                .accordion__icon {
-                    transform: rotate(45deg); 
-                    color: $red;
-                }
+            .accordion__icon {
+                transform: rotate(45deg); 
+                color: $red;
             }
         }
+    }
 
 
     &__header {
