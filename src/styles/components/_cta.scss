@@ -10,15 +10,15 @@
         padding: 160px 0 140px;
     }
 
-    &__grid {
-        display: flex;
-        flex-direction: column;
-        gap: 40px;
+&__grid {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
 
-        @media (min-width: 1024px) {
-            flex-direction: row;
-            justify-content: space-between;
-        }
+    @media (min-width: 1024px) {
+        flex-direction: row;
+        justify-content: space-between;
+    }
 }
 
 &__title {
@@ -28,10 +28,6 @@
     color: $white !important; 
     text-transform: uppercase;
     margin: 0;
-
-    .accent-red {
-        color: $red !important;
-    }
 
     @media (min-width: 768px) {
         font-size: 52px; 
@@ -57,32 +53,32 @@
     }
 }
 
-    &__stats {
-        display: flex;
-        gap: 80px;
-        margin-bottom: 60px;
-    }
+&__stats {
+    display: flex;
+    gap: 80px;
+    margin-bottom: 60px;
+}
 
-    &__stats-item {
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-    }
+&__stats-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
 
-    &__stats-label {
-        font-size: 16px; 
-        font-weight: 400;
-        color: $gray;
-    }
+&__stats-label {
+    font-size: 16px; 
+    font-weight: 400;
+    color: $gray;
+}
 
-    &__stats-number{
-        font-size:  28px; 
-        font-weight: 600;
-        color: $white;
+&__stats-number{
+    font-size:  28px; 
+    font-weight: 600;
+    color: $white;
 
-        &--red {
-            color: $red;
-        }
+&--red {
+    color: $red;
     }
+  }
 }
 

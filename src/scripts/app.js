@@ -24,3 +24,46 @@ function closeMenu(){
     menu.classList.remove("menu--open");
 }
 
+
+//timer
+ const targetDate = new Date('2026-09-01T00:00:00').getTime();
+
+        function updateTimer() {
+            const now = new Date().getTime();
+            console.log(now);
+            let diff = targetDate - now;
+            console.log(diff);
+            if (diff <= 0) return;
+
+            const second = 1000;
+            const minute = second * 60;
+            const hour = minute * 60;
+            const day = hour * 24;
+            const week = day * 7;
+            const month = day * 30.44;
+            const year = day * 365.25;
+
+            const y = Math.floor(diff / year);
+            diff -= y * year;
+            const mo = Math.floor(diff / month);
+            diff -= mo * month;
+            const w = Math.floor(diff / week);
+            diff -= w * week;
+            const d = Math.floor(diff / day);
+            diff -= d * day;
+            const h = Math.floor(diff / hour);
+            diff -= h * hour;
+            const m = Math.floor(diff / minute);
+            diff -= m * minute;
+            const s = Math.floor(diff / second);
+
+           
+            document.getElementById('months').innerText = mo;
+            document.getElementById('weeks').innerText = w;
+            document.getElementById('days').innerText = d;
+           
+
+        }
+
+        setInterval(updateTimer, 1000); // Mise à jour chaque seconde pour voir le mouvement
+        updateTimer();
