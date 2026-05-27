@@ -44,6 +44,11 @@
     }
 
 
+    &__number {
+        
+    }
+
+
     &__list {
         list-style: none;
         padding: 0;
@@ -57,9 +62,9 @@
 
     
 
-    &__el {
+    &__ul {
         a {
-            color: $white;
+            color: $red;
             display: inline-block;
             text-decoration: none;
             font-size: 25px; 
