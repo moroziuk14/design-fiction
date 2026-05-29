@@ -1,8 +1,13 @@
 .header {
     width: 100%;
-    padding: 20px;
+    padding: 15px;
     border-bottom: 1px solid $gray;
     font-family: $font-mono;
+    position: sticky;
+    top: 0;
+    overflow: hidden;
+    background-color: $bg-color; 
+    z-index: 100;
     
     a {
         color: $white;

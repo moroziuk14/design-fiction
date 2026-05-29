@@ -1,6 +1,5 @@
 html, body {
   max-width: 100%;
-  overflow-x: hidden;
   margin: 0;
   padding: 0;
 }
@@ -181,9 +180,14 @@ p {
 
 .header {
   width: 100%;
-  padding: 20px;
+  padding: 15px;
   border-bottom: 1px solid #6C6C6C;
   font-family: "Montserrat", sans-serif;
+  position: sticky;
+  top: 0;
+  overflow: hidden;
+  background-color: #161616;
+  z-index: 100;
 }
 .header a {
   color: #FFFFFF;
