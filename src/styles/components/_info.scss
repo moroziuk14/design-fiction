@@ -1,7 +1,7 @@
 
 .info-section {
     padding-top: 20px;    
-    padding-bottom: 20px;
+    padding-bottom: 50px;
     border-bottom: 1px solid $gray;
 
     @media (min-width: 768px) {
@@ -32,7 +32,7 @@
 }
 
 &__left-column {
-    padding: 4px 15px 10px 15px;
+    padding: 4px 15px -15px 15px;
     align-self: flex-start;
 
     @media (min-width: 1024px) {
@@ -154,7 +154,9 @@
     color: $white;
     text-transform: uppercase;
     margin-bottom: 45px;
+    margin-top: 45px;
     text-align: center; 
+    
 
     @media (min-width: 768px) {
         font-size: 63px; 
@@ -172,7 +174,7 @@
 
 /*page 4 routine*/
 .info-block {
-    padding: 60px 0 ;
+    padding: 10px 0 ;
     
     &__left {
         color: $red;
