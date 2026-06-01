@@ -54,7 +54,7 @@ p {
 .hero, .rules-hero {
   position: relative;
   width: 100%;
-  min-height: 100vh;
+  min-height: 90vh;
   padding: 80px 0px 40px;
   display: flex;
   flex-direction: column;
@@ -63,12 +63,11 @@ p {
 }
 @media (min-width: 1024px) {
   .hero, .rules-hero {
-    min-height: 700px;
-    padding: 140px 0px 80px;
+    min-height: 100vh;
   }
 }
-.hero__intro, .hero__invisible {
-  display: none;
+.hero__invisible {
+  color: #FFFFFF;
 }
 .hero__image {
   position: absolute;
@@ -76,6 +75,7 @@ p {
   left: 0;
   width: 100%;
   height: 100%;
+  z-index: 1;
 }
 .hero__image img {
   width: 100%;
@@ -84,7 +84,47 @@ p {
      object-fit: cover;
   -o-object-position: center;
      object-position: center;
+}
+.hero__overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
   background: linear-gradient(to right, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.3) 50%, rgba(0, 0, 0, 0.8) 100%);
+}
+.hero__container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  padding: 15px 0 60px;
+  z-index: 2;
+}
+@media (min-width: 1024px) {
+  .hero__container {
+    padding: 140px 0px 80px;
+  }
+}
+.hero__content-middle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  margin-bottom: auto;
+  width: 100%;
+}
+.hero__intro p {
+  color: #FF2A2A;
+  margin: 0 0 5px 0;
+  font-style: italic;
+  font-weight: 200;
+}
+.hero__bottom {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  width: 100%;
 }
 .hero__title {
   font-weight: 500;
@@ -94,6 +134,9 @@ p {
   color: #FFFFFF;
   margin: 0;
   margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
 }
 @media (min-width: 1024px) {
   .hero__title {
@@ -109,11 +152,17 @@ p {
   letter-spacing: 0;
   font-weight: 300;
   text-transform: uppercase;
+  max-width: 250px;
 }
 @media (min-width: 1024px) {
   .hero__status {
     font-size: 18px;
   }
+}
+.hero__description {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 .hero__description p {
   margin: 0;
@@ -121,13 +170,13 @@ p {
   line-height: 1.5;
   color: #FFFFFF;
   margin-bottom: 25px;
-  max-width: 350px;
+  max-width: 270px;
   font-weight: 200;
 }
 @media (min-width: 1024px) {
   .hero__description p {
-    font-size: 21px;
-    max-width: 700px;
+    font-size: 18px;
+    max-width: 300px;
   }
 }
 .hero__description a {
@@ -143,6 +192,15 @@ p {
 .hero__description a:hover {
   background-color: #FF2A2A;
   color: #FFFFFF;
+}
+
+.hero__status--mobile {
+  display: none;
+}
+@media (max-width: 1023px) {
+  .hero__status--mobile {
+    display: block;
+  }
 }
 
 /*page protocole */
