@@ -147,7 +147,7 @@
                     Prendre le risque et s'y rendre. Si vous êtes chanceux, 
                     l'État couvre 100% de vos besoins.
                 </p>
-                    <button class="btn-action btn-action--accept">
+                    <button id="btn-accept" class="btn-action btn-action--accept">
                         ACCEPTER
                     </button>
                </div>
@@ -157,7 +157,7 @@
                     Ignorer l'alerte. Vous restez sur place, vous perdez votre statut, 
                     et vous êtes exclu du système.
                 </p>
-                <button class="btn-action btn-action--refuse">
+                <button id="btn-refuse" class="btn-action btn-action--refuse">
                   REFUSER
                 </button>
 
@@ -167,16 +167,16 @@
     </div>
 </section>
 
-<dialog id="decisionAccept">
+<dialog id="modal-accept">
   <h3>Vous avez choisi le risque</h3>
   <p>Vous pouvez commencer</p>
-  <button>FERMER</button>
+  <button id="close-accept" class="btn-close" >FERMER</button>
 </dialog>
 
-<dialog id="decisionRefuse">
+<dialog id="modal-refuse">
   <h3>Vous refuser</h3>
   <p>Vous refuser</p>
-  <button>FERMER</button>
+  <button id="close-refuse" class="btn-close" >FERMER</button>
 </dialog>
 
 <!-- call to action fin de la page -->
