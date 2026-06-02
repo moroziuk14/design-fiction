@@ -76,3 +76,34 @@ if (document.getElementById('days')) {
     
 setInterval(updateTimer, 1000); // Mise à jour chaque seconde pour voir le mouvement
 }
+
+
+//button accepter/refuse sur la page protocole / decision panel
+const btnAccept = document.getElementById("btn-accept");
+const btnRefuse = document.getElementById("btn-refuse");
+
+//modal window
+const modalAccept = document.getElementById("modal-accept");
+const modalRefuse = document.getElementById("modal-refuse");
+
+//button "fermer" 
+const closeAccept = document.getElementById("close-accept");
+const closeRefuse = document.getElementById("close-refuse");
+
+//showModal() pour afficher modal window au clic
+btnAccept.addEventListener("click", () => {
+    modalAccept.showModal();
+  });
+
+  btnRefuse.addEventListener("click", () => {
+    modalRefuse.showModal();
+  });
+
+//.close() pour fermer window
+closeAccept.addEventListener("click", () => {
+    modalAccept.close();
+  });
+
+  closeRefuse.addEventListener("click", () => {
+    modalRefuse.close();
+  });
