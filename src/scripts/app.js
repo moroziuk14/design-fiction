@@ -67,6 +67,9 @@ function updateTimer() {
     document.getElementById('months').innerText = mo;
     document.getElementById('weeks').innerText = w;
     document.getElementById('days').innerText = d;
+    document.getElementById('hours').innerText = h;
+    document.getElementById('minutes').innerText = m;
+    document.getElementById('seconds').innerText = s;
 
 
 }
@@ -76,6 +79,8 @@ if (document.getElementById('days')) {
     
 setInterval(updateTimer, 1000); // Mise à jour chaque seconde pour voir le mouvement
 }
+
+
 
 
 //button accepter/refuse sur la page protocole / decision panel

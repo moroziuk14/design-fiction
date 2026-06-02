@@ -42,3 +42,25 @@ dialog {
         color: $black;
     }
 }
+
+.modal-timer {
+    margin: 20px 0;
+
+    &__wrapper {
+        display: flex;
+        gap: 15px;
+        margin-top: 10px;
+    }
+
+    .unit {
+        font-family: $font-main;
+        font-size: 14px;
+        color: $white;
+        
+        .number {
+            font-size: 24px;
+            color: $red;
+            font-weight: 700;
+        }
+    }
+}

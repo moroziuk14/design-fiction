@@ -169,7 +169,17 @@
 
 <dialog id="modal-accept">
   <h3>Vous avez choisi le risque</h3>
-  <p>Vous pouvez commencer</p>
+
+  <div class="modal-timer">
+  <p>Vous pouvez commencer dans :</p>
+
+    <div class="modal-timer__wrapper">
+       <div class="unit"><span class="number" id="hours">0</span>h</div>
+       <div class="unit"><span class="number" id="minutes">0</span>min</div>
+       <div class="unit"><span class="number" id="seconds">0</span>s</div>
+    </div>
+  </div>
+
   <button id="close-accept" class="btn-close" >FERMER</button>
 </dialog>
 

@@ -1583,4 +1583,23 @@ dialog::backdrop {
 .btn-close:hover {
   background-color: #FFFFFF;
   color: #000000;
+}
+
+.modal-timer {
+  margin: 20px 0;
+}
+.modal-timer__wrapper {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+.modal-timer .unit {
+  font-family: "Roboto Mono", monospace;
+  font-size: 14px;
+  color: #FFFFFF;
+}
+.modal-timer .unit .number {
+  font-size: 24px;
+  color: #FF2A2A;
+  font-weight: 700;
 }/*# sourceMappingURL=app.css.map */
