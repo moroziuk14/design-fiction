@@ -234,6 +234,22 @@
     @extend .hero;
     min-height: 60vh;
 
+    .hero__container {
+        min-height: 60vh; 
+        padding-top: 80px; 
+        
+        @media (min-width: 768px) {
+            min-height: 60vh; 
+            padding-top: 120px;
+        }
+
+        @media (min-width: 1024px) {
+            min-height: 70vh; 
+            padding-bottom: 50px;
+        }
+    }
+
+
     &__status {
         display: block; 
         font-size: 13px; 
