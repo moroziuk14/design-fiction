@@ -1627,4 +1627,39 @@ dialog::backdrop {
   min-width: 750px;
   height: auto;
   border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.credits-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 2rem;
+  max-width: 800px;
+}
+.credits-list__item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+@media (max-width: 600px) {
+  .credits-list__item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+}
+.credits-list__label {
+  font-family: "Roboto Mono", monospace;
+  font-size: 0.9rem;
+  color: #888;
+}
+.credits-list__link {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 300;
+  transition: color 0.3s ease;
+}
+.credits-list__link:hover {
+  color: #cc0000;
 }/*# sourceMappingURL=app.css.map */
