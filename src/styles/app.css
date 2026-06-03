@@ -1602,4 +1602,16 @@ dialog::backdrop {
   font-size: 24px;
   color: #FF2A2A;
   font-weight: 700;
+}
+
+.info-section__title {
+  font-size: 44px;
+  font-weight: 400;
+  color: #FFFFFF;
+  font-family: "Montserrat", sans-serif;
+}
+
+.push-case .info-section__main-text {
+  max-width: 915px;
+  font-weight: 300;
 }/*# sourceMappingURL=app.css.map */
