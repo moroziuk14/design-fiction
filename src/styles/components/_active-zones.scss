@@ -60,13 +60,13 @@
 
 &__map-image {
     width: 100%; 
-    max-width: 1000px; 
+    max-width: 850px; 
     height: auto;
     margin-top: 35px;
 
     @media (min-width: 1024px) {
         margin-top: 0; 
-        max-width: none;
+        max-width: 900px;
     }
   }
 }
