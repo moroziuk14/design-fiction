@@ -91,6 +91,8 @@ const modalRefuse = document.getElementById("modal-refuse");
 const closeAccept = document.getElementById("close-accept");
 const closeRefuse = document.getElementById("close-refuse");
 
+
+if (btnAccept && btnRefuse && closeAccept && closeRefuse) {
 //showModal() pour afficher modal window au clic
 btnAccept.addEventListener("click", () => {
     modalAccept.showModal();
@@ -108,3 +110,4 @@ closeAccept.addEventListener("click", () => {
   closeRefuse.addEventListener("click", () => {
     modalRefuse.close();
   });
+}
