@@ -67,11 +67,7 @@ function updateTimer() {
     document.getElementById('months').innerText = mo;
     document.getElementById('weeks').innerText = w;
     document.getElementById('days').innerText = d;
-    document.getElementById('hours').innerText = h;
-    document.getElementById('minutes').innerText = m;
-    document.getElementById('seconds').innerText = s;
-
-
+    
 }
 
 if (document.getElementById('days')) {

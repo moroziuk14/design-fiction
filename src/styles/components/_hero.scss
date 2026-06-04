@@ -1,13 +1,19 @@
 .hero  {
     position: relative;
     width: 100%;
-    min-height: 50vh;
-    padding: 10px 0px 40px; 
+    min-height: 40vh;
+    padding: 10px 0px 10px; 
     display: flex;
     flex-direction: column;
     justify-content: flex-start;  
     overflow: hidden;
     
+
+    @media (min-width: 768px) {
+        min-height: 60vh; 
+        padding: 0;
+    }
+
     @media (min-width: 1024px) {
         min-height: 100vh; 
         padding: 0;
@@ -153,11 +159,13 @@
 
  &__status--desktop {
     display: block;
+    font-size: 21px; 
+    text-align: left;
 
     @media (min-width: 768px) {
         display: block; 
-        font-size: 18px; 
-        max-width: 300px; 
+        font-size: 25px; 
+        max-width: 300px;
         line-height: 1.5;
         text-align: right; 
     }
@@ -165,8 +173,8 @@
     @media (min-width: 1024px) {
        margin-right: 50px;
        display: block; 
-       font-size: 25px; 
-       max-width: 450px; 
+       font-size: 30px; 
+       max-width: 450px;
        line-height: 1.6;
        
     }
@@ -185,27 +193,30 @@
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+    gap: 15px;
     width: 100%;
     margin-bottom: 10px;
 
     @media (min-width: 768px) {
         flex-direction: row;
         align-items: center; 
-        justify-content: space-between; 
+        justify-content: flex-start; 
+        gap: 30px;
         margin-bottom: 0;
     }
 
     @media (min-width: 1024px) {
         flex-direction: row;
         align-items: center;
-        justify-content: space-between;
+        justify-content: flex-start;
         margin-bottom: 0;
+        gap: 45px;
     }
 }
 
 &__title {
     font-weight: 500; 
-    font-size: 83px; 
+    font-size: 75px; 
     line-height: 1.2; 
     letter-spacing: 1.2px; 
     color: $white;
@@ -215,7 +226,7 @@
     white-space: nowrap;
 
     @media (min-width: 768px) {
-        font-size: 96px; 
+        font-size: 90px; 
         margin: 0; 
     }
 

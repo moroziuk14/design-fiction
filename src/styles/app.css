@@ -54,12 +54,18 @@ p {
 .hero, .rules-hero {
   position: relative;
   width: 100%;
-  min-height: 50vh;
-  padding: 10px 0px 40px;
+  min-height: 40vh;
+  padding: 10px 0px 10px;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
   overflow: hidden;
+}
+@media (min-width: 768px) {
+  .hero, .rules-hero {
+    min-height: 60vh;
+    padding: 0;
+  }
 }
 @media (min-width: 1024px) {
   .hero, .rules-hero {
@@ -194,11 +200,13 @@ p {
 }
 .hero__status--desktop {
   display: block;
+  font-size: 21px;
+  text-align: left;
 }
 @media (min-width: 768px) {
   .hero__status--desktop {
     display: block;
-    font-size: 18px;
+    font-size: 25px;
     max-width: 300px;
     line-height: 1.5;
     text-align: right;
@@ -208,7 +216,7 @@ p {
   .hero__status--desktop {
     margin-right: 50px;
     display: block;
-    font-size: 25px;
+    font-size: 30px;
     max-width: 450px;
     line-height: 1.6;
   }
@@ -226,6 +234,7 @@ p {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  gap: 15px;
   width: 100%;
   margin-bottom: 10px;
 }
@@ -233,7 +242,8 @@ p {
   .hero__bottom {
     flex-direction: row;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-start;
+    gap: 30px;
     margin-bottom: 0;
   }
 }
@@ -241,13 +251,14 @@ p {
   .hero__bottom {
     flex-direction: row;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-start;
     margin-bottom: 0;
+    gap: 45px;
   }
 }
 .hero__title {
   font-weight: 500;
-  font-size: 83px;
+  font-size: 75px;
   line-height: 1.2;
   letter-spacing: 1.2px;
   color: #FFFFFF;
@@ -258,7 +269,7 @@ p {
 }
 @media (min-width: 768px) {
   .hero__title {
-    font-size: 96px;
+    font-size: 90px;
     margin: 0;
   }
 }
