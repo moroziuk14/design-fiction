@@ -1,4 +1,6 @@
 .active-zones {
+    display: flex;
+    flex-direction: column;
     padding-bottom: 60px;
     padding-top: 60px;
 
@@ -7,6 +9,9 @@
         padding-bottom: 120px;
     }
 
+    &__main {
+        display: block; 
+    }
 
 &__header {
     display: flex;

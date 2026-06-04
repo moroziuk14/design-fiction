@@ -30,6 +30,9 @@
     color: $white !important; 
     text-transform: uppercase;
     margin: 0;
+    display: flex;
+    flex-wrap: wrap;    
+    gap: 0 15px;
 
     @media (min-width: 768px) {
         font-size: 52px; 
@@ -40,8 +43,13 @@
     }
 }
 
+&__line {
+     display: block; 
+}
+
 &__button {
     display: inline-block;
+    white-space: nowrap;
     margin-top: 15px;
     font-size: 18px;
     color: $red;
@@ -76,6 +84,8 @@
     font-size: 16px; 
     font-weight: 400;
     color: $gray;
+    display: flex;       
+    flex-direction: column;
 }
 
 &__stats-number{
@@ -89,3 +99,6 @@
   }
 }
 
+.label-line {
+    display: block; 
+}

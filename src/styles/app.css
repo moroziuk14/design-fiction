@@ -327,6 +327,9 @@ p {
   color: #FFFFFF;
   text-transform: uppercase;
   margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 @media (min-width: 768px) {
   .rules-hero__title {
@@ -342,6 +345,9 @@ p {
     line-height: 1;
     margin-bottom: 50px;
   }
+}
+.rules-hero__line {
+  display: block;
 }
 .rules-hero__subtitle {
   font-size: 16px;
@@ -577,6 +583,9 @@ p {
   margin-bottom: 45px;
   margin-top: 45px;
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 @media (min-width: 768px) {
   .decision-title {
@@ -591,6 +600,9 @@ p {
     margin-top: -45px;
     margin-bottom: 60px;
   }
+}
+.decision-title__line {
+  display: block;
 }
 
 /*page 4 routine*/
@@ -847,6 +859,8 @@ p {
 }
 
 .active-zones {
+  display: flex;
+  flex-direction: column;
   padding-bottom: 60px;
   padding-top: 60px;
 }
@@ -855,6 +869,9 @@ p {
     padding-top: 120px;
     padding-bottom: 120px;
   }
+}
+.active-zones__main {
+  display: block;
 }
 .active-zones__header {
   display: flex;
@@ -1034,6 +1051,9 @@ p {
   color: #FFFFFF;
   line-height: 1.4;
   margin-bottom: 15px;
+}
+.footer__address-line, .footer__phone-line {
+  display: block;
 }
 
 @keyframes pulse-dot {
@@ -1222,6 +1242,9 @@ p {
   color: #FFFFFF !important;
   text-transform: uppercase;
   margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 15px;
 }
 @media (min-width: 768px) {
   .cta__title {
@@ -1233,8 +1256,12 @@ p {
     font-size: 63px;
   }
 }
+.cta__line {
+  display: block;
+}
 .cta__button {
   display: inline-block;
+  white-space: nowrap;
   margin-top: 15px;
   font-size: 18px;
   color: #FF2A2A;
@@ -1266,6 +1293,8 @@ p {
   font-size: 16px;
   font-weight: 400;
   color: #6C6C6C;
+  display: flex;
+  flex-direction: column;
 }
 .cta__stats-number {
   font-size: 28px;
@@ -1274,6 +1303,10 @@ p {
 }
 .cta__stats-number--red {
   color: #FF2A2A;
+}
+
+.label-line {
+  display: block;
 }
 
 .chrono {
